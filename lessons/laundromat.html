@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 32 課 · 去洗衣店洗衣服｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 32 課 · 2026-11-29</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">去洗衣店洗衣服</p>
+    <h1>안녕하세요.</h1>
+    <p>去洗衣店洗衣服，問衣服能不能放進洗衣機、問價錢和時間，請店員洗好後用簡訊通知。</p>
+    <img class="hero-img" src="../assets/laundromat.jpg" alt="去洗衣店洗衣服場景：溫馨的粉彩洗衣店裡，女孩把衣服放進圓窗洗衣機，旁邊是一排粉色和薄荷綠的洗衣機，窗邊灑進柔和的陽光">
+    <div class="korean">
+      <p>안녕하세요.</p>
+      <p>옷을 세탁하고 싶어요.</p>
+      <p>이 옷은 세탁기에 넣어도 돼요?</p>
+      <p>네, 넣어도 돼요.</p>
+      <p>세탁은 얼마예요?</p>
+      <p>오천 원이에요.</p>
+      <p>얼마나 걸려요?</p>
+      <p>한 시간 걸려요.</p>
+      <p>세탁이 다 되면 알려 주세요.</p>
+      <p>네, 문자로 알려 드릴게요.</p>
+      <p>감사합니다.</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/laundromat.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:32）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/laundromat.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>你好。</li>
+      <li>我想洗衣服。</li>
+      <li>這件衣服可以放進洗衣機嗎？</li>
+      <li>可以，放進去沒關係。</li>
+      <li>洗衣服多少錢？</li>
+      <li>五千韓元。</li>
+      <li>要花多久？</li>
+      <li>要花一個小時。</li>
+      <li>洗好之後請告訴我。</li>
+      <li>好的，我會用簡訊告訴你。</li>
+      <li>謝謝。</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. -고 싶어요（想做……）</h3>
+      <p>是什麼：動詞詞幹 + -고 싶어요，表示「想做……」，是表達願望最常用的句型。句型結構：動詞詞幹 + -고 싶어요。短文例句：옷을 세탁하고 싶어요.（我想洗衣服。）再舉一例：커피를 마시고 싶어요.（我想喝咖啡。）容易錯的地方：-고 싶어요 前面要接動詞詞幹，不能直接接名詞；세탁하다 的詞幹是 세탁하-，所以是 세탁하고 싶어요，不是「세탁 싶어요」。</p>
+      <h3>2. -아/어도 돼요（可以……嗎／沒關係）</h3>
+      <p>是什麼：動詞詞幹 + -아/어도 돼요，表示允許，「可以……、沒關係」的意思。句型結構：動詞詞幹 + -아/어도 돼요（詞幹最後母音是 ㅏ 或 ㅗ 時用 -아，其他用 -어）。短文例句：이 옷은 세탁기에 넣어도 돼요?（這件衣服可以放進洗衣機嗎？）再舉一例：여기에 앉아도 돼요?（可以在這裡坐嗎？）容易錯的地方：돼요 要寫成 돼，不是 되；넣다 的詞幹是 넣-，最後母音是 ㅓ，所以是 넣어도 돼요，不是「넣아도 돼요」。</p>
+      <h3>3. -(으)면（如果／當……的時候）</h3>
+      <p>是什麼：動詞詞幹 + -(으)면，表示條件，「如果……、當……的時候」。句型結構：動詞詞幹 + -(으)면（詞幹以子音結尾用 -으면，母音結尾用 -면）。短文例句：세탁이 다 되면 알려 주세요.（洗好之後請告訴我。）再舉一例：비가 오면 우산을 가져가세요.（如果下雨，請帶雨傘。）容易錯的地方：되다 的詞幹是 되-，以母音結尾，所以是 되면，不是「되으면」；-면 前面不用再加時間詞「時候」。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>옷</b> 衣服（ot）—— 옷을 세탁하고 싶어요.（我想洗衣服。）</li>
+      <li><b>세탁하다</b> 洗衣服（se-tak-ha-da）—— 세탁은 얼마예요?（洗衣服多少錢？）</li>
+      <li><b>세탁기</b> 洗衣機（se-tak-gi）—— 이 옷은 세탁기에 넣어도 돼요?（這件衣服可以放進洗衣機嗎？）</li>
+      <li><b>넣다</b> 放進去（neot-da）—— 네, 넣어도 돼요.（可以，放進去沒關係。）</li>
+      <li><b>얼마</b> 多少錢（eol-ma）—— 세탁은 얼마예요?（洗衣服多少錢？）</li>
+      <li><b>걸리다</b> 花（時間）（geol-li-da）—— 얼마나 걸려요?（要花多久？） 한 시간 걸려요.（要花一個小時。）</li>
+      <li><b>문자</b> 簡訊（mun-ja）—— 문자로 알려 드릴게요.（我會用簡訊告訴你。）</li>
+      <li><b>알려 주다</b> 告訴（al-lyeo ju-da）—— 세탁이 다 되면 알려 주세요.（洗好之後請告訴我。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>一句一句慢慢讀，問句「이 옷은 세탁기에 넣어도 돼요?」「얼마나 걸려요?」句尾要輕輕揚起來；「돼요」讀作 dwae-yo，要讀得清楚一點。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">옷을 자주 세탁해요? 😊</p>
+    <p>（你經常洗衣服嗎？）</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 32 課</p></footer>
+</body>
+</html>
