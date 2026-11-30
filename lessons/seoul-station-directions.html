@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 33 課 · 地鐵問路去首爾站｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 33 課 · 2026-11-30</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">地鐵問路去首爾站</p>
+    <h1>안녕하세요.</h1>
+    <p>地鐵問路去首爾站，問地鐵站在哪裡、怎麼去首爾站、坐幾號線、有幾站、幾號出口。</p>
+    <img class="hero-img" src="../assets/seoul-station-directions.jpg" alt="地鐵問路去首爾站場景：明亮友善的首爾地鐵站大廳，女孩向站務員問路，牆上有彩色地鐵路線圖，背景是驗票閘門，粉彩卡通風格">
+    <div class="korean">
+      <p>안녕하세요.</p>
+      <p>실례합니다.</p>
+      <p>지하철역이 어디예요?</p>
+      <p>저쪽이에요.</p>
+      <p>서울역에 어떻게 가요?</p>
+      <p>2호선으로 가세요.</p>
+      <p>이 역에서 갈아타세요.</p>
+      <p>몇 정거장이에요?</p>
+      <p>세 정거장이에요.</p>
+      <p>서울역은 몇 번 출구예요?</p>
+      <p>3번 출구예요.</p>
+      <p>감사합니다.</p>
+      <p>천만에요.</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/seoul-station-directions.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:34）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/seoul-station-directions.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>你好。</li>
+      <li>不好意思，打擾一下。</li>
+      <li>地鐵站在哪裡？</li>
+      <li>在那邊。</li>
+      <li>怎麼去首爾站？</li>
+      <li>坐二號線去。</li>
+      <li>在這個站換乘。</li>
+      <li>有幾站？</li>
+      <li>有三站。</li>
+      <li>首爾站是幾號出口？</li>
+      <li>三號出口。</li>
+      <li>謝謝。</li>
+      <li>不客氣。</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. -에（去……地方／在……地方）</h3>
+      <p>是什麼：名詞 + -에，表示動作的目的地或所在的地方，「去……、在……」的意思。句型結構：場所名詞 + -에 + 動詞。短文例句：서울역에 어떻게 가요?（怎麼去首爾站？）再舉一例：집에 가요.（我回家。）容易錯的地方：-에 是「去某地」或「在某地」，不是「從某地出發」；「從首爾站來」要用 -에서 와요，不要說「서울역에 와요」來表示出發點。</p>
+      <h3>2. -에서（在……做動作／在……換乘）</h3>
+      <p>是什麼：名詞 + -에서，表示動作發生的地點，「在……」的意思。句型結構：場所名詞 + -에서 + 動詞。短文例句：이 역에서 갈아타세요.（在這個站換乘。）再舉一例：카페에서 공부해요.（我在咖啡店讀書。）容易錯的地方：-에서 和 -에 容易搞混；-에 是目的地或靜止的位置（서울역에 가요），-에서 是做動作的地方（이 역에서 갈아타세요），換乘是動作，所以用 -에서。</p>
+      <h3>3. 몇（幾個／幾號）</h3>
+      <p>是什麼：몇 + 數量詞，表示「幾個、幾號」，問數量或編號時用。句型結構：몇 + 數量詞（정거장、번 等）。短文例句：몇 정거장이에요?（有幾站？）／서울역은 몇 번 출구예요?（首爾站是幾號出口？）再舉一例：몇 시예요?（幾點了？）容易錯的地方：몇 後面一定要加數量詞，不能只說「몇이에요?」；問「幾號出口」時說「몇 번 출구」，不要說「몇 출구」。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>실례하다</b> 不好意思、打擾一下（sil-lye-ha-da）—— 실례합니다.（不好意思，打擾一下。）</li>
+      <li><b>지하철역</b> 地鐵站（ji-ha-cheol-yeok）—— 지하철역이 어디예요?（地鐵站在哪裡？）</li>
+      <li><b>어디</b> 哪裡（eo-di）—— 지하철역이 어디예요?（地鐵站在哪裡？）</li>
+      <li><b>저쪽</b> 那邊（jeo-jjok）—— 저쪽이에요.（在那邊。）</li>
+      <li><b>서울역</b> 首爾站（seo-ul-yeok）—— 서울역에 어떻게 가요?（怎麼去首爾站？）</li>
+      <li><b>갈아타다</b> 換乘（gal-a-ta-da）—— 이 역에서 갈아타세요.（在這個站換乘。）</li>
+      <li><b>정거장</b> 站（jeong-geo-jang）—— 몇 정거장이에요?（有幾站？）</li>
+      <li><b>출구</b> 出口（chul-gu）—— 서울역은 몇 번 출구예요?（首爾站是幾號出口？）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>一句一句慢慢讀，問句「지하철역이 어디예요?」「몇 정거장이에요?」句尾要輕輕揚起來；「갈아타세요」要慢慢讀，重音放在「타」上。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">지하철을 자주 타요? 😊</p>
+    <p>（你經常搭地鐵嗎？）</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 33 課</p></footer>
+</body>
+</html>
