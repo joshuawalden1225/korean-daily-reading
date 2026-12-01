@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 34 課 · 今天天氣很冷｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 34 課 · 2026-12-01</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">今天天氣很冷</p>
+    <h1>오늘 날씨가 어때요?</h1>
+    <p>今天天氣很冷，學會說下雪、刮風、穿厚外套、戴手套和小心感冒。</p>
+    <img class="hero-img" src="../assets/cold-weather.jpg" alt="今天天氣很冷場景：下雪的冬天早上，女孩穿著厚外套、圍巾和手套，手裡拿著一杯熱茶，粉彩卡通風格">
+    <div class="korean">
+      <p>오늘 날씨가 어때요?</p>
+      <p>오늘은 정말 추워요.</p>
+      <p>아침에 눈이 조금 왔어요.</p>
+      <p>바람도 많이 불어요.</p>
+      <p>두꺼운 코트를 입으세요.</p>
+      <p>목도리도 하세요.</p>
+      <p>밖에 나가면 장갑을 끼세요.</p>
+      <p>따뜻한 차를 마시세요.</p>
+      <p>감기에 조심하세요.</p>
+      <p>네, 조심할게요.</p>
+      <p>내일은 더 추울 거예요?</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/cold-weather.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:32）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/cold-weather.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>今天天氣怎麼樣？</li>
+      <li>今天真的很冷。</li>
+      <li>早上下了一點雪。</li>
+      <li>風也很大。</li>
+      <li>請穿上厚外套。</li>
+      <li>也請圍上圍巾。</li>
+      <li>出門的話，請戴上手套。</li>
+      <li>請喝一杯熱茶。</li>
+      <li>請小心感冒。</li>
+      <li>好的，我會小心的。</li>
+      <li>明天會更冷嗎？</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. -도：也／都</h3>
+      <p>是什麼：名詞 + -도，表示「也、都」，把同樣的情況加到另一個東西上。句型結構：名詞 + -도。短文例句：바람도 많이 불어요.（風也很大。）再舉一例：저도 학생이에요.（我也是學生。）容易錯的地方：-도 會取代 은/는/이/가，不能兩個一起用；要說「바람도」，不要說「바람이도」。</p>
+      <h3>2. -(으)세요：請……</h3>
+      <p>是什麼：動詞詞幹 + -(으)세요，是很禮貌的請求，「請……」的意思。句型結構：動詞詞幹 + -(으)세요（詞幹以子音結尾用 -으세요，母音結尾用 -세요）。短文例句：두꺼운 코트를 입으세요.（請穿上厚外套。）再舉一例：여기에 앉으세요.（請坐在這裡。）容易錯的地方：입다 的詞幹是 입-，以子音結尾，所以是 입으세요，不是「입세요」；마시다 的詞幹是 마시-，以母音結尾，所以是 마시세요。</p>
+      <h3>3. -(으)면：如果／……的話</h3>
+      <p>是什麼：動詞詞幹 + -(으)면，表示條件，「如果……、……的話」。句型結構：動詞詞幹 + -(으)면（詞幹以子音結尾用 -으면，母音結尾用 -면）。短文例句：밖에 나가면 장갑을 끼세요.（出門的話，請戴上手套。）再舉一例：비가 오면 우산을 가져가세요.（如果下雨，請帶雨傘。）容易錯的地方：나가다 的詞幹是 나가-，以母音結尾，所以是 나가면，不是「나가으면」；-면 前面不用再加「時候」。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>날씨</b> 天氣（nal-ssi）—— 오늘 날씨가 어때요?（今天天氣怎麼樣？）</li>
+      <li><b>춥다</b> 冷（chup-da）—— 오늘은 정말 추워요.（今天真的很冷。）</li>
+      <li><b>눈</b> 雪（nun）—— 아침에 눈이 조금 왔어요.（早上下了一點雪。）</li>
+      <li><b>바람</b> 風（ba-ram）—— 바람도 많이 불어요.（風也很大。）</li>
+      <li><b>코트</b> 外套、大衣（ko-teu）—— 두꺼운 코트를 입으세요.（請穿上厚外套。）</li>
+      <li><b>목도리</b> 圍巾（mok-do-ri）—— 목도리도 하세요.（也請圍上圍巾。）</li>
+      <li><b>장갑</b> 手套（jang-gap）—— 밖에 나가면 장갑을 끼세요.（出門的話，請戴上手套。）</li>
+      <li><b>감기</b> 感冒（gam-gi）—— 감기에 조심하세요.（請小心感冒。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>一句一句慢慢讀，問句「오늘 날씨가 어때요?」「내일은 더 추울 거예요?」句尾要輕輕揚起來；「추워요」讀作 chu-wo-yo，要慢慢讀；「조심하세요」重音放在「심」上。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">오늘 코트를 입었어요?</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 34 課</p></footer>
+</body>
+</html>
