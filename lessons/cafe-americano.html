@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 37 課 · 去咖啡店點餐｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 37 課 · 2026-12-04</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">去咖啡店點餐</p>
+    <h1>안녕하세요.</h1>
+    <p>去咖啡店點一杯冰美式，學會說熱的還是冰的、選中杯、問價錢和用卡結帳。</p>
+    <img class="hero-img" src="../assets/cafe-americano.jpg" alt="去咖啡店點餐場景：溫馨的咖啡店櫃檯，店員把一杯冰美式遞給微笑的客人，粉彩卡通風格">
+    <div class="korean">
+      <p>안녕하세요.</p>
+      <p>어서 오세요.</p>
+      <p>아메리카노 한 잔 주세요.</p>
+      <p>뜨거운 거요, 차가운 거요?</p>
+      <p>차가운 거 주세요.</p>
+      <p>크기는 어떻게 할까요?</p>
+      <p>보통으로 주세요.</p>
+      <p>얼마예요?</p>
+      <p>사천오백 원이에요.</p>
+      <p>카드로 계산할게요.</p>
+      <p>감사합니다.</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/cafe-americano.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:25）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/cafe-americano.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>你好。</li>
+      <li>歡迎光臨。</li>
+      <li>請給我一杯美式咖啡。</li>
+      <li>要熱的，還是冰的？</li>
+      <li>請給我冰的。</li>
+      <li>尺寸要哪一種呢？</li>
+      <li>請給我中杯。</li>
+      <li>多少錢？</li>
+      <li>四千五百韓元。</li>
+      <li>我用卡結帳。</li>
+      <li>謝謝。</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. -은 거 / -는 거（……的東西）</h3>
+      <p>是什麼：動詞 + -은 거 / -는 거，把動作變成「……的東西」，用來指前面說過的那個東西。句型結構：動詞詞幹 + -은 거（子音結尾）／-는 거（母音結尾）。短文例句：뜨거운 거요?（要熱的嗎？）／차가운 거 주세요.（請給我冰的。）再舉一例：큰 거 주세요.（請給我大杯的。）容易錯的地方：뜨겁다 的詞幹以子音 ㅂ 結尾，所以是 뜨거운 거；차갑다 也是子音結尾，所以是 차가운 거，不要說成「뜨겁는 거」。</p>
+      <h3>2. 잔（杯，數飲料的量詞）</h3>
+      <p>是什麼：數杯子、飲料時用的量詞，「一杯、兩杯」。句型結構：數字 + 잔 + 주세요。短文例句：아메리카노 한 잔 주세요.（請給我一杯美式咖啡。）再舉一例：커피 두 잔 주세요.（請給我兩杯咖啡。）容易錯的地方：一杯是 한 잔，不是「일 잔」；數飲料用 잔，數一般東西用 개，不要混用。</p>
+      <h3>3. -으로 / -로（用……／以……的方式）</h3>
+      <p>是什麼：名詞 + -으로 / -로，表示用的工具或方式，「用……」「以……」。句型結構：名詞 + -으로（子音結尾）／-로（母音結尾）。短文例句：카드로 계산할게요.（我用卡結帳。）再舉一例：보통으로 주세요.（請給我中杯的。）容易錯的地方：카드 以子音 ㄷ 結尾，所以是 카드로，不是「카드으로」；보통 以子音 ㅇ 結尾，所以是 보통으로。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>아메리카노</b> 美式咖啡（a-me-ri-ka-no）—— 아메리카노 한 잔 주세요.（請給我一杯美式咖啡。）</li>
+      <li><b>어서 오세요</b> 歡迎光臨（eo-seo o-se-yo）—— 어서 오세요.（歡迎光臨。）</li>
+      <li><b>잔</b> 杯（數飲料的量詞）（jan）—— 아메리카노 한 잔 주세요.（請給我一杯美式咖啡。）</li>
+      <li><b>뜨겁다</b> 熱的、燙的（tteu-geop-da）—— 뜨거운 거요?（要熱的嗎？）</li>
+      <li><b>차갑다</b> 冰的、冷的（cha-gap-da）—— 차가운 거 주세요.（請給我冰的。）</li>
+      <li><b>크기</b> 尺寸、大小（keu-gi）—— 크기는 어떻게 할까요?（尺寸要哪一種呢？）</li>
+      <li><b>보통</b> 普通、中杯（bo-tong）—— 보통으로 주세요.（請給我中杯。）</li>
+      <li><b>계산하다</b> 結帳、付款（gye-san-ha-da）—— 카드로 계산할게요.（我用卡結帳。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>問句「뜨거운 거요, 차가운 거요?」「크기는 어떻게 할까요?」句尾要輕輕揚起來；「아메리카노」讀作 a-me-ri-ka-no，重音在「카」上；一句一句慢慢讀，數字「사천오백」要讀清楚。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">커피 좋아하세요? 😊</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 37 課</p></footer>
+</body>
+</html>
