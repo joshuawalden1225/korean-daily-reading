@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 38 課 · 坐公車去市中心｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 38 課 · 2026-12-05</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">坐公車去市中心</p>
+    <h1>실례합니다.</h1>
+    <p>坐公車去市中心，學會問公車去不去市廳、在哪裡搭車、問票價和用交通卡。</p>
+    <img class="hero-img" src="../assets/bus-city-hall.jpg" alt="坐公車去市中心場景：溫柔的早上，一位女孩拿著交通卡站在粉彩公車站等車，淺藍色公車正開過來，櫻花樹下灑著柔和陽光，粉彩卡通風格">
+    <div class="korean">
+      <p>실례합니다.</p>
+      <p>이 버스는 시청에 가요?</p>
+      <p>네, 시청에 가요.</p>
+      <p>어디에서 타요?</p>
+      <p>저기 정류장에서 타요.</p>
+      <p>버스 요금이 얼마예요?</p>
+      <p>천사백 원이에요.</p>
+      <p>교통카드 있어요?</p>
+      <p>네, 있어요.</p>
+      <p>버스가 곧 와요?</p>
+      <p>네, 곧 와요.</p>
+      <p>감사합니다.</p>
+      <p>천만에요.</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/bus-city-hall.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:27）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/bus-city-hall.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>不好意思。</li>
+      <li>這輛公車去市廳嗎？</li>
+      <li>是的，去市廳。</li>
+      <li>在哪裡搭車？</li>
+      <li>在那邊的公車站搭車。</li>
+      <li>公車票價多少錢？</li>
+      <li>一千四百韓元。</li>
+      <li>有交通卡嗎？</li>
+      <li>有，有。</li>
+      <li>公車快來了嗎？</li>
+      <li>是的，快來了。</li>
+      <li>謝謝。</li>
+      <li>不客氣。</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. -에 가요（去……）</h3>
+      <p>是什麼：場所名詞 + -에 + 가요，表示「去某個地方」，是問路、說目的地時最常用的句型。句型結構：場所名詞 + -에 + 가요。短文例句：이 버스는 시청에 가요?（這輛公車去市廳嗎？）再舉一例：학교에 가요.（我去學校。）容易錯的地方：-에 在這裡是「往……去」的意思；如果說「在某地做動作」要用 -에서，不要說成「시청에서 가요」。</p>
+      <h3>2. -에서 타요（在……搭車）</h3>
+      <p>是什麼：場所名詞 + -에서 + 타요，表示「在某個地方搭車」，搭車、上車都是動作，所以用 -에서。句型結構：場所名詞 + -에서 + 타요。短文例句：저기 정류장에서 타요.（在那邊的公車站搭車。）再舉一例：지하철역에서 타요.（在地鐵站搭車。）容易錯的地方：-에서 是「在某地做動作」，-에 是「去某地」或「在某地」；問「在哪裡搭車」要說 어디에서 타요?，不要說成「어디에 타요?」。</p>
+      <h3>3. 곧（快要、馬上）</h3>
+      <p>是什麼：時間副詞，放在動詞前面，表示「很快就要……了」。句型結構：곧 + 動詞。短文例句：버스가 곧 와요.（公車快來了。）再舉一例：곧 가요.（我馬上就去。）容易錯的地方：곧 一定要放在動詞前面，不要放在句尾說成「버스가 와요 곧」；곧 와요 是「快來了」，不是「已經來了」。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>버스</b> 公車（beo-seu）—— 이 버스는 시청에 가요?（這輛公車去市廳嗎？）</li>
+      <li><b>시청</b> 市廳（si-cheong）—— 네, 시청에 가요.（是的，去市廳。）</li>
+      <li><b>정류장</b> 公車站（jeong-ryu-jang）—— 저기 정류장에서 타요.（在那邊的公車站搭車。）</li>
+      <li><b>요금</b> 票價、費用（yo-geum）—— 버스 요금이 얼마예요?（公車票價多少錢？）</li>
+      <li><b>교통카드</b> 交通卡（gyo-tong-ka-deu）—— 교통카드 있어요?（有交通卡嗎？）</li>
+      <li><b>곧</b> 快要、馬上（got）—— 버스가 곧 와요.（公車快來了。）</li>
+      <li><b>타다</b> 搭、乘坐（ta-da）—— 어디에서 타요?（在哪裡搭車？）</li>
+      <li><b>오다</b> 來（o-da）—— 버스가 곧 와요.（公車快來了。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>問句「이 버스는 시청에 가요?」「버스가 곧 와요?」句尾要輕輕揚起來；「정류장」讀作 jeong-ryu-jang，「교통카드」讀作 gyo-tong-ka-deu；一句一句慢慢讀，數字「천사백」要讀清楚。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">버스 자주 타요? 😊</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 38 課</p></footer>
+</body>
+</html>
