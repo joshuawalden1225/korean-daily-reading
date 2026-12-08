@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 41 課 · 餐廳點餐｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 41 課 · 2026-12-08</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">餐廳點餐</p>
+    <h1>안녕하세요.</h1>
+    <p>在餐廳點餐，學會說人數、點紫菜包飯、問價錢和結帳。</p>
+    <img class="hero-img" src="../assets/restaurant-kimbap.jpg" alt="餐廳點餐場景：在溫馨的小餐館裡點紫菜包飯，服務員親切地招呼客人，桌上有紫菜包飯和水，粉彩卡通風格">
+    <div class="korean">
+      <p>안녕하세요.</p>
+      <p>두 명이요.</p>
+      <p>여기에 앉아요.</p>
+      <p>네, 감사합니다.</p>
+      <p>뭐 드시겠어요?</p>
+      <p>김밥 주세요.</p>
+      <p>물도 주세요.</p>
+      <p>김밥 하나에 얼마예요?</p>
+      <p>오천 원이에요.</p>
+      <p>맛있어요?</p>
+      <p>네, 아주 맛있어요.</p>
+      <p>계산해 주세요.</p>
+      <p>감사합니다.</p>
+      <p>천만에요.</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/restaurant-kimbap.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:25）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/restaurant-kimbap.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>你好。</li>
+      <li>兩位。</li>
+      <li>坐這裡。</li>
+      <li>好的，謝謝。</li>
+      <li>要吃點什麼呢？</li>
+      <li>請給我紫菜包飯。</li>
+      <li>也請給我水。</li>
+      <li>一個紫菜包飯多少錢？</li>
+      <li>五千韓元。</li>
+      <li>好吃嗎？</li>
+      <li>是的，非常好吃。</li>
+      <li>請結帳。</li>
+      <li>謝謝。</li>
+      <li>不客氣。</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. 名詞 + 주세요（請給我……）</h3>
+      <p>是什麼：名詞 + 주세요，是點餐或請人拿東西時最常用的說法，意思是「請給我……」。句型結構：東西名詞 + 주세요。短文例句：김밥 주세요.（請給我紫菜包飯。）再舉一例：커피 주세요.（請給我咖啡。）容易錯的地方：주세요 是很客氣的說法，點餐時直接說「김밥」會顯得沒禮貌；주세요 前面要放名詞，不要放動詞，例如不要說「먹어요 주세요」。</p>
+      <h3>2. 얼마예요?（多少錢？）</h3>
+      <p>是什麼：얼마예요? 用來問價錢，意思是「多少錢？」，買東西、點餐時都會用到。句型結構：東西名詞 + 얼마예요? 短文例句：김밥 하나에 얼마예요?（一個紫菜包飯多少錢？）再舉一例：이거 얼마예요?（這個多少錢？）容易錯的地方：얼마 是「多少錢」，不要和 얼마나（多麼、多久）搞混；問價錢用 얼마예요，問「要多久」才用 얼마나 걸려요?</p>
+      <h3>3. 數字 + 명（人數的量詞）</h3>
+      <p>是什麼：數字 + 명，用來說有幾個人，명 是計算人數的量詞。句型結構：數字 + 명 + -이요。短文例句：두 명이요.（兩位。）再舉一例：세 명이요.（三位。）容易錯的地方：說人數要用 명，不要只說數字；두 명 後面的 -이요 是「是……」的口氣，進餐廳說「두 명이요」就是「我們兩位」的意思。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>안녕하세요</b> 你好（an-nyeong-ha-se-yo）—— 進餐廳先說 안녕하세요，很有禮貌。</li>
+      <li><b>두 명</b> 兩個人（du myeong）—— 두 명이요.（兩位。）</li>
+      <li><b>김밥</b> 紫菜包飯（gim-bap）—— 김밥 주세요.（請給我紫菜包飯。）</li>
+      <li><b>물</b> 水（mul）—— 물도 주세요.（也請給我水。）</li>
+      <li><b>얼마</b> 多少錢（eol-ma）—— 김밥 하나에 얼마예요?（一個紫菜包飯多少錢？）</li>
+      <li><b>원</b> 韓元（won）—— 오천 원이에요.（五千韓元。）</li>
+      <li><b>맛있다</b> 好吃（ma-sit-da）—— 네, 아주 맛있어요.（是的，非常好吃。）</li>
+      <li><b>계산하다</b> 結帳（gye-san-ha-da）—— 계산해 주세요.（請結帳。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>問句「뭐 드시겠어요?」「맛있어요?」句尾要輕輕揚起來；「김밥 하나에 얼마예요?」在「얼마예요」前面稍作停頓；「아주 맛있어요」的「아주」讀重一點，聽起來就很真心。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">오늘 점심 뭐 먹어요?</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 41 課</p></footer>
+</body>
+</html>

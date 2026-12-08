@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 39 課 · 去醫院看病｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 39 課 · 2026-12-06</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">去醫院看病</p>
+    <h1>어디가 아파요?</h1>
+    <p>去醫院看病，學會說哪裡不舒服、頭痛發燒、吃藥多喝水，好好休息。</p>
+    <img class="hero-img" src="../assets/hospital-visit.jpg" alt="去醫院看病場景：溫柔的診間裡，親切的醫生戴著聽診器問診，年輕女生坐在病床邊，桌上有體溫計、水和藥，窗邊有綠植，粉彩卡通風格">
+    <div class="korean">
+      <p>어디가 아파요?</p>
+      <p>머리가 아파요.</p>
+      <p>열도 있어요?</p>
+      <p>네, 열이 있어요.</p>
+      <p>목도 아파요.</p>
+      <p>기침도 해요?</p>
+      <p>네, 기침도 해요.</p>
+      <p>약을 먹어요.</p>
+      <p>물을 많이 마셔요.</p>
+      <p>오늘은 집에서 쉬어요.</p>
+      <p>내일 다시 와요.</p>
+      <p>푹 쉬세요.</p>
+      <p>감사합니다.</p>
+      <p>괜찮아요.</p>
+      <p>빨리 나아요.</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/hospital-visit.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:28）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/hospital-visit.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>哪裡不舒服？</li>
+      <li>頭痛。</li>
+      <li>也有發燒嗎？</li>
+      <li>是的，有發燒。</li>
+      <li>喉嚨也痛。</li>
+      <li>也咳嗽嗎？</li>
+      <li>是的，也咳嗽。</li>
+      <li>吃藥吧。</li>
+      <li>多喝水。</li>
+      <li>今天在家休息。</li>
+      <li>明天再來。</li>
+      <li>好好休息。</li>
+      <li>謝謝。</li>
+      <li>不客氣。</li>
+      <li>快點好起來。</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. -가/-이 아파요（哪裡痛）</h3>
+      <p>是什麼：身體部位名詞 + -가/-이 + 아파요，表示「某個地方痛」，是看病時最常用的句型。句型結構：身體部位名詞 + -가/-이 + 아파요。短文例句：머리가 아파요.（頭痛。）再舉一例：배가 아파요.（肚子痛。）容易錯的地方：主格助詞 -가/-이 不能省略，也不能換成 -를；說「頭痛」是 머리가 아파요，不要說成「머리를 아파요」。</p>
+      <h3>2. -도（也、還）</h3>
+      <p>是什麼：加在名詞後面的助詞，表示「也、還」，用來追加一項症狀或事情。句型結構：名詞 + -도。短文例句：열도 있어요?（也有發燒嗎？）再舉一例：목도 아파요.（喉嚨也痛。）容易錯的地方：-도 一定要放在名詞後面，不能放在動詞後面；「我也去」是 나도 가요，不要說成「나요 가도」。</p>
+      <h3>3. -(으)세요（請……吧）</h3>
+      <p>是什麼：動詞詞幹 + -(으)세요，是很客氣的命令／請求形，醫生叮囑病人時常用。句型結構：動詞詞幹 + -(으)세요。短文例句：푹 쉬세요.（好好休息。）再舉一例：약을 먹으세요.（請吃藥。）容易錯的地方：詞幹以元音結尾用 -세요，以輔音結尾用 -으세요；먹다 要說 먹으세요，不要說成「먹세요」。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>머리</b> 頭（meo-ri）—— 머리가 아파요.（頭痛。）</li>
+      <li><b>아프다</b> 痛（a-peu-da）—— 목도 아파요.（喉嚨也痛。）</li>
+      <li><b>열</b> 發燒（yeol）—— 열이 있어요.（有發燒。）</li>
+      <li><b>목</b> 喉嚨（mok）—— 목도 아파요.（喉嚨也痛。）</li>
+      <li><b>기침</b> 咳嗽（gi-chim）—— 기침도 해요?（也咳嗽嗎？）</li>
+      <li><b>약</b> 藥（yak）—— 약을 먹어요.（吃藥吧。）</li>
+      <li><b>물</b> 水（mul）—— 물을 많이 마셔요.（多喝水。）</li>
+      <li><b>쉬다</b> 休息（swi-da）—— 푹 쉬세요.（好好休息。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>問句「어디가 아파요?」「열도 있어요?」句尾要輕輕揚起來；「머리가 아파요」在「머리가」後面稍作停頓；「푹 쉬세요」語氣放輕放慢，像醫生溫柔地叮囑一樣。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">오늘 몸이 어때요? 😊</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 39 課</p></footer>
+</body>
+</html>

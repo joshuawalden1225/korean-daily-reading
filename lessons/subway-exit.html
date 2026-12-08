@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 40 課 · 地鐵問路｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 40 課 · 2026-12-07</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">地鐵問路</p>
+    <h1>실례합니다.</h1>
+    <p>在地鐵站問路，學會說車站在哪裡、幾號出口、要走多久。</p>
+    <img class="hero-img" src="../assets/subway-exit.jpg" alt="地鐵站問路場景：向站務員問三號出口在哪裡">
+    <div class="korean">
+      <p>실례합니다.</p>
+      <p>지하철역이 어디예요?</p>
+      <p>이쪽으로 가세요.</p>
+      <p>오른쪽으로 가세요.</p>
+      <p>조금만 더 가세요.</p>
+      <p>거기에 역이 있어요.</p>
+      <p>몇 번 출구예요?</p>
+      <p>삼 번 출구예요.</p>
+      <p>얼마나 걸려요?</p>
+      <p>오 분쯤 걸려요.</p>
+      <p>감사합니다.</p>
+      <p>천만에요.</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/subway-exit.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:24）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/subway-exit.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>不好意思，打擾一下。</li>
+      <li>地鐵站在哪裡？</li>
+      <li>往這邊走。</li>
+      <li>往右邊走。</li>
+      <li>再走一點點。</li>
+      <li>那裡就有車站。</li>
+      <li>幾號出口？</li>
+      <li>三號出口。</li>
+      <li>要走多久？</li>
+      <li>大約要走五分鐘。</li>
+      <li>謝謝。</li>
+      <li>不客氣。</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. 「-이/-가 어디예요?」：問某個地方在哪裡</h3>
+      <p>是什麼：名詞 + -이/-가 + 어디예요?，用來問某個地方在哪裡，是問路時最常用的句型。句型結構：地點名詞 + -이/-가 + 어디예요? 短文例句：지하철역이 어디예요?（地鐵站在哪裡？）再舉一例：화장실이 어디예요?（洗手間在哪裡？）容易錯的地方：어디 是「哪裡」，不要和 어떻게（怎麼、如何）搞混；問「在哪裡」用 어디예요，問「怎麼去」才用 어떻게 가요?</p>
+      <h3>2. 「-(으)로」：往……、向……</h3>
+      <p>是什麼：名詞 + -(으)로，表示方向「往……」，指路時常和 가세요 一起用。句型結構：方向名詞 + -(으)로 + 가세요。短文例句：이쪽으로 가세요.（往這邊走。）再舉一例：왼쪽으로 가세요.（往左邊走。）容易錯的地方：-으로 用在輔音結尾的名詞後，-로 用在元音結尾或 ㄹ 結尾的名詞後；이쪽 後面是 -으로，不要說成「이쪽로」。</p>
+      <h3>3. 「-쯤」：大約</h3>
+      <p>是什麼：數量詞 + -쯤，表示「大約、大概」，讓時間或數量的說法更自然。句型結構：數量詞 + -쯤。短文例句：오 분쯤 걸려요.（大約要走五分鐘。）再舉一例：삼 분쯤 기다려요.（大約等三分鐘。）容易錯的地方：-쯤 放在數量詞後面，不能放在名詞後面；오 분쯤 是「大約五分鐘」，不要說成「쯤 오 분」。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>실례합니다</b> 不好意思、打擾一下（sil-lye-ham-ni-da）—— 問路開頭先說 실례합니다，很有禮貌。</li>
+      <li><b>지하철역</b> 地鐵站（ji-ha-cheol-lyeok）—— 지하철역이 어디예요?（地鐵站在哪裡？）</li>
+      <li><b>어디</b> 哪裡（eo-di）—— 어디예요?（在哪裡？）</li>
+      <li><b>이쪽</b> 這邊（i-jjok）—— 이쪽으로 가세요.（往這邊走。）</li>
+      <li><b>오른쪽</b> 右邊（o-reun-jjok）—— 오른쪽으로 가세요.（往右邊走。）</li>
+      <li><b>조금</b> 一點點（jo-geum）—— 조금만 더 가세요.（再走一點點。）</li>
+      <li><b>출구</b> 出口（chul-gu）—— 몇 번 출구예요?（幾號出口？）</li>
+      <li><b>걸리다</b> 花（時間）（geol-li-da）—— 오 분쯤 걸려요.（大約要走五分鐘。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>問句「지하철역이 어디예요?」「얼마나 걸려요?」句尾要輕輕揚起來；「이쪽으로 가세요」在「이쪽으로」後面稍作停頓；「오 분쯤」讀得慢一點，聽起來就像在估算時間。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">오늘 어디에 가요?</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 40 課</p></footer>
+</body>
+</html>
