@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 42 課 · 天氣很好，約朋友去公園散步｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 42 課 · 2026-12-09</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">天氣很好，約朋友去公園散步</p>
+    <h1>안녕하세요, 수진 씨.</h1>
+    <p>天氣很好，約朋友週末去公園散步，學會邀請對方、說「因為……所以」和約時間。</p>
+    <img class="hero-img" src="../assets/sunny-park-walk.jpg" alt="天氣很好約朋友去公園散步場景：陽光明媚的公園裡，兩位好朋友沿著小路散步，其中一位拿著外帶咖啡，粉彩卡通風格">
+    <div class="korean">
+      <p>안녕하세요, 수진 씨.</p>
+      <p>오늘 날씨가 정말 좋아요.</p>
+      <p>하늘이 파랗고 바람이 시원해요.</p>
+      <p>춥지 않고 따뜻해요.</p>
+      <p>날씨가 좋아서 기분이 좋아요.</p>
+      <p>주말에 공원에 갈까요?</p>
+      <p>토요일 오후 두 시에 만나요.</p>
+      <p>같이 산책하고 커피도 마셔요.</p>
+      <p>좋아요, 토요일에 봐요.</p>
+      <p>기대돼요!</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/sunny-park-walk.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:27）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/sunny-park-walk.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>你好，秀珍。</li>
+      <li>今天天氣真的很好。</li>
+      <li>天空很藍，風很涼爽。</li>
+      <li>不冷，很溫暖。</li>
+      <li>因為天氣好，所以心情很好。</li>
+      <li>週末要不要去公園？</li>
+      <li>週六下午兩點見面吧。</li>
+      <li>一起散步，也喝杯咖啡。</li>
+      <li>好啊，週六見。</li>
+      <li>好期待！</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. -(으)ㄹ까요?（要不要……呢？）</h3>
+      <p>是什麼：動詞詞幹 + -(으)ㄹ까요?，用來提議或邀請對方一起做某件事，意思是「要不要……呢？」。句型結構：動詞詞幹 + -(으)ㄹ까요?。短文例句：주말에 공원에 갈까요?（週末要不要去公園？）再舉一例：같이 커피 마실까요?（一起喝咖啡好嗎？）容易錯的地方：詞幹以母音結尾用 -ㄹ까요（가다 → 갈까요），以子音結尾用 -을까요（먹다 → 먹을까요）；不要說成「갈래요?」，那是比較隨便的說法，對不太熟的朋友用 -ㄹ까요? 更客氣。</p>
+      <h3>2. -아서/어서（因為……所以）</h3>
+      <p>是什麼：動詞或形容詞詞幹 + -아서/어서，表示原因，意思是「因為……所以」。句型結構：詞幹 + -아서/어서 + 後面結果。短文例句：날씨가 좋아서 기분이 좋아요.（因為天氣好，所以心情很好。）再舉一例：배가 고파서 밥을 먹어요.（因為肚子餓，所以吃飯。）容易錯的地方：詞幹最後一個母音是 ㅏ 或 ㅗ 時用 -아서（좋다 → 좋아서），其他母音用 -어서（춥다 → 추워서）；不要把 -아서/어서 和表示順序的 -고 搞混，-고 只是「然後」，沒有「因為」的意思。</p>
+      <h3>3. 時間 + -에（在……時候）</h3>
+      <p>是什麼：表示時間的名詞後面加 -에，意思是「在……（時候）」，用來說什麼時候做某件事。句型結構：時間名詞 + -에 + 動詞。短文例句：토요일 오후 두 시에 만나요.（週六下午兩點見面吧。）再舉一例：아침에 운동해요.（早上運動。）容易錯的地方：-에 只用在時間詞後面，不要用在「今天」「明天」「週末」這些本身就表示時間的副詞後面，例如不要說「오늘에 만나요」，直接說「오늘 만나요」就好。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>날씨</b> 天氣（nal-ssi）—— 오늘 날씨가 정말 좋아요.（今天天氣真的很好。）</li>
+      <li><b>하늘</b> 天空（ha-neul）—— 하늘이 파랗고 바람이 시원해요.（天空很藍，風很涼爽。）</li>
+      <li><b>바람</b> 風（ba-ram）—— 바람이 시원해요.（風很涼爽。）</li>
+      <li><b>시원하다</b> 涼爽（si-won-ha-da）—— 물이 시원해요.（水很涼爽。）</li>
+      <li><b>따뜻하다</b> 溫暖（tta-tteut-ha-da）—— 오늘은 따뜻해요.（今天很溫暖。）</li>
+      <li><b>주말</b> 週末（ju-mal）—— 주말에 공원에 갈까요?（週末要不要去公園？）</li>
+      <li><b>산책하다</b> 散步（san-chaek-ha-da）—— 같이 산책해요.（一起散步吧。）</li>
+      <li><b>기대되다</b> 期待（gi-dae-doe-da）—— 기대돼요!（好期待！）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>問句「주말에 공원에 갈까요?」句尾要輕輕揚起來；「날씨가 좋아서 기분이 좋아요」在「좋아서」後面稍作停頓；「정말 좋아요」的「정말」讀重一點，聽起來就很開心。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">주말에 뭐 해요?</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 42 課</p></footer>
+</body>
+</html>
