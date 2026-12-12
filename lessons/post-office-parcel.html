@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 45 課 · 在郵局寄包裹｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 45 課 · 2026-12-12</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">在郵局寄包裹</p>
+    <h1>안녕하세요.</h1>
+    <p>在郵局把裝著書和衣服的箱子寄到中國，問價錢和需要幾天。</p>
+    <img class="hero-img" src="../assets/post-office-parcel.jpg" alt="在郵局寄包裹場景：溫馨的郵局櫃檯前，女孩把裝著書和衣服的紙箱交給微笑的郵局職員，架上有包裹和信封，窗邊灑進柔和的陽光，粉彩卡通風格">
+    <div class="korean">
+      <p>안녕하세요.</p>
+      <p>이 상자를 중국으로 보내고 싶어요.</p>
+      <p>상자 안에 책하고 옷이 있어요.</p>
+      <p>얼마예요? 그리고 며칠 걸려요?</p>
+      <p>만 오천 원이에요. 사흘쯤 걸려요.</p>
+      <p>네, 알겠어요. 제 주소는 여기에 써 있어요.</p>
+      <p>감사합니다. 잘 부탁드립니다.</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/post-office-parcel.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:24）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/post-office-parcel.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>你好。</li>
+      <li>我想把這個箱子寄到中國。</li>
+      <li>箱子裡有書和衣服。</li>
+      <li>多少錢？還有，需要幾天？</li>
+      <li>一萬五千韓元。大約需要三天。</li>
+      <li>好的，我知道了。我的地址寫在這裡。</li>
+      <li>謝謝。拜託您了。</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. -고 싶어요（想……）</h3>
+      <p>是什麼：動詞詞幹後面加 -고 싶어요，表示自己想做某件事。句型結構：動詞詞幹 + -고 싶어요。短文例句：이 상자를 중국으로 보내고 싶어요.（我想把這個箱子寄到中國。）再舉一例：커피를 마시고 싶어요.（我想喝咖啡。）容易錯的地方：說自己想做某事用 -고 싶어요；不要把 싶어요 前面的動詞變成過去式。</p>
+      <h3>2. -하고（和、與）</h3>
+      <p>是什麼：名詞後面加 -하고，把兩個東西連起來，意思是「和」。句型結構：名詞 + -하고 + 名詞。短文例句：책하고 옷이 있어요.（有書和衣服。）再舉一例：빵하고 우유가 있어요.（有麵包和牛奶。）容易錯的地方：-하고 放在第一個名詞後面，不要放在兩個名詞中間單獨說；口語裡很常用。</p>
+      <h3>3. -쯤（大約……）</h3>
+      <p>是什麼：放在時間或數量後面，表示大約、不完全確定。句型結構：時間／數量 + -쯤。短文例句：사흘쯤 걸려요.（大約需要三天。）再舉一例：열 시쯤 만나요.（大約十點見面。）容易錯的地方：-쯤 要緊貼在前面的詞後面，中間不要加空格；它表示大概，不要用在已經很確定的時間上。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>우체국</b> 郵局（u-che-guk）—— 우체국에 왔어요.（我來到郵局了。）</li>
+      <li><b>상자</b> 箱子（sang-ja）—— 이 상자를 보내고 싶어요.（我想寄這個箱子。）</li>
+      <li><b>보내다</b> 寄、送（bo-nae-da）—— 중국으로 보내고 싶어요.（我想寄到中國。）</li>
+      <li><b>안에</b> 裡面（a-ne）—— 상자 안에 책이 있어요.（箱子裡有書。）</li>
+      <li><b>옷</b> 衣服（ot）—— 옷이 있어요.（有衣服。）</li>
+      <li><b>걸리다</b> 需要（時間）（geol-li-da）—— 사흘쯤 걸려요.（大約需要三天。）</li>
+      <li><b>주소</b> 地址（ju-so）—— 제 주소는 여기에 써 있어요.（我的地址寫在這裡。）</li>
+      <li><b>부탁드립니다</b> 拜託您了（bu-tak-deu-rim-ni-da）—— 잘 부탁드립니다.（拜託您了。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>「얼마예요?」和「며칠 걸려요?」句尾輕輕揚起；「사흘쯤 걸려요」在「사흘쯤」後稍微停一下；「잘 부탁드립니다」慢慢說，聽起來禮貌。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">우체국에서 무엇을 보내고 싶어요? 😊</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 45 課</p></footer>
+</body>
+</html>
