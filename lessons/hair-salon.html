@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 46 課 · 在理髮店剪頭髮｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 46 課 · 2026-12-13</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">在理髮店剪頭髮</p>
+    <h1>안녕하세요. 오늘 머리를 자르고 싶어요.</h1>
+    <p>在理髮店剪頭髮，學會說不要太短、修剪瀏海和問需要多久。</p>
+    <img class="hero-img" src="../assets/hair-salon.jpg" alt="在理髮店剪頭髮場景：溫馨的理髮店裡，女孩坐在椅子上，理髮師微笑著幫她修剪瀏海，圓鏡和粉彩瓶子，窗邊灑進柔和的陽光，粉彩卡通風格">
+    <div class="korean">
+      <p>안녕하세요. 오늘 머리를 자르고 싶어요.</p>
+      <p>너무 짧지 않게 해 주세요.</p>
+      <p>앞머리도 조금 다듬어 주세요.</p>
+      <p>얼마나 걸려요? 삼십 분쯤 걸려요.</p>
+      <p>네, 좋아요. 잘 부탁드립니다.</p>
+      <p>감사합니다. 마음에 들어요.</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/hair-salon.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:21）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/hair-salon.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>你好。今天我想剪頭髮。</li>
+      <li>請不要剪得太短。</li>
+      <li>瀏海也請稍微修剪一下。</li>
+      <li>需要多久？大約需要三十分鐘。</li>
+      <li>好的，很好。拜託您了。</li>
+      <li>謝謝。我很喜歡。</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. -아/어 주세요（請幫我……）</h3>
+      <p>是什麼：禮貌地請對方幫忙做某件事，是日常生活中非常常用的句型。句型結構：動詞詞幹 + -아/어 주세요。短文例句：앞머리도 조금 다듬어 주세요.（瀏海也請稍微修剪一下。）再舉一例：물을 주세요.（請給我水。）容易錯的地方：-아/어 的選擇要看動詞詞幹的母音；先記住整句「해 주세요」「다듬어 주세요」這樣常見的搭配，說起來更自然。</p>
+      <h3>2. -도（也）</h3>
+      <p>是什麼：放在名詞後面，表示「也」，把另一個東西或事情加進來。句型結構：名詞 + -도。短文例句：앞머리도 조금 다듬어 주세요.（瀏海也請稍微修剪一下。）再舉一例：저도 가요.（我也去。）容易錯的地方：-도 要緊貼在名詞後面，中間不要加空格；它通常代替主語或賓語助詞，不要再疊加。</p>
+      <h3>3. 마음에 들어요（很喜歡、合心意）</h3>
+      <p>是什麼：固定說法，表示某樣東西合自己的心意、很喜歡。句型結構：名詞 + 마음에 들어요／直接說 마음에 들어요。短文例句：감사합니다. 마음에 들어요.（謝謝。我很喜歡。）再舉一例：이 옷이 마음에 들어요.（我喜歡這件衣服。）容易錯的地方：這裡的 들어요 不是「進去」的意思，要整句一起記，不要逐字翻譯。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>미용실</b> 理髮店、美容院（mi-yong-sil）—— 미용실에 왔어요.（我來到理髮店了。）</li>
+      <li><b>머리</b> 頭髮、頭（meo-ri）—— 머리를 자르고 싶어요.（我想剪頭髮。）</li>
+      <li><b>자르다</b> 剪、切（ja-reu-da）—— 머리를 잘라 주세요.（請幫我剪頭髮。）</li>
+      <li><b>짧다</b> 短（jjal-da）—— 너무 짧지 않게 해 주세요.（請不要剪得太短。）</li>
+      <li><b>앞머리</b> 瀏海（ap-meo-ri）—— 앞머리도 다듬어 주세요.（瀏海也請修剪一下。）</li>
+      <li><b>조금</b> 一點、稍微（jo-geum）—— 조금 다듬어 주세요.（請稍微修剪一下。）</li>
+      <li><b>얼마나</b> 多久、多少（eol-ma-na）—— 얼마나 걸려요?（需要多久？）</li>
+      <li><b>마음에 들어요</b> 很喜歡（ma-eum-e deu-reo-yo）—— 마음에 들어요.（我很喜歡。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>「얼마나 걸려요?」句尾輕輕揚起；「너무 짧지 않게」在「짧지」後稍微停一下再接「않게 해 주세요」；「마음에 들어요」慢慢說，帶著滿意的語氣。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">머리를 자르고 싶어요? 😊</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 46 課</p></footer>
+</body>
+</html>
