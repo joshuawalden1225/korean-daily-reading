@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 47 課 · 搭計程車去首爾站｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 47 課 · 2026-12-14</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">搭計程車去首爾站</p>
+    <h1>안녕하세요. 서울역으로 가 주세요.</h1>
+    <p>搭計程車去首爾站，學會說目的地、放行李、問塞不塞車和用卡付款。</p>
+    <img class="hero-img" src="../assets/taxi-seoul-station.jpg" alt="搭計程車去首爾站場景：女生在首爾街邊搭計程車，友善的司機幫她把行李放進後車廂，遠處是火車站建築，粉彩卡通風格">
+    <div class="korean">
+      <p>안녕하세요. 서울역으로 가 주세요.</p>
+      <p>네, 알겠어요. 짐은 트렁크에 넣어 드릴까요?</p>
+      <p>네, 부탁해요. 지금 길이 많이 막혀요?</p>
+      <p>조금 막혀요. 삼십 분쯤 걸릴 거예요.</p>
+      <p>괜찮아요. 천천히 가 주세요.</p>
+      <p>여기서 세워 주세요. 카드로 계산할게요.</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/taxi-seoul-station.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:25）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/taxi-seoul-station.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>你好。請去首爾站。</li>
+      <li>好的，我知道了。要我幫您把行李放進後車廂嗎？</li>
+      <li>好的，拜託了。現在路上很塞車嗎？</li>
+      <li>有一點塞。大約會需要三十分鐘。</li>
+      <li>沒關係。請慢慢開。</li>
+      <li>請在這裡停車。我用卡付款。</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. -(으)로（往……／用……）</h3>
+      <p>是什麼：可以表示方向「往……」，也可以表示方法「用……」。句型結構：名詞 + (으)로（有尾音用 -으로，沒尾音或以 ㄹ 結尾用 -로）。短文例句：서울역으로 가 주세요.（請去首爾站。）／카드로 계산할게요.（我用卡付款。）再舉一例：집으로 가요.（我回家。）容易錯的地方：서울역 有尾音 ㄱ，所以用 으로；카드 沒尾音，所以只用 로，不要寫成 카드으로。</p>
+      <h3>2. -(으)ㄹ 거예요（應該會……）</h3>
+      <p>是什麼：表示推測「應該會……」，也可以用來說自己的打算。句型結構：動詞詞幹 + (으)ㄹ 거예요。短文例句：삼십 분쯤 걸릴 거예요.（大約會需要三十分鐘。）再舉一例：내일 비가 올 거예요.（明天應該會下雨。）容易錯的地方：거예요 不要寫成 거에요；걸리다 變成 걸릴 거예요，中間不要再加 을。</p>
+      <h3>3. -아/어 드릴까요?（要我幫您……嗎？）</h3>
+      <p>是什麼：禮貌地問對方「要我幫您做……嗎？」，是對別人用的謙讓說法。句型結構：動詞詞幹 + -아/어 드릴까요?。短文例句：짐은 트렁크에 넣어 드릴까요?（要我幫您把行李放進後車廂嗎？）再舉一例：문을 열어 드릴까요?（要我幫您開門嗎？）容易錯的地方：드릴까요 是問對方需不需要幫忙時用的；說自己想做某事時不要用它。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>택시</b> 計程車（taek-si）—— 택시를 탔어요.（我搭了計程車。）</li>
+      <li><b>역</b> 車站（yeok）—— 서울역으로 가 주세요.（請去首爾站。）</li>
+      <li><b>짐</b> 行李（jim）—— 짐은 트렁크에 넣어 주세요.（請把行李放進後車廂。）</li>
+      <li><b>트렁크</b> 後車廂（teu-reong-keu）—— 짐은 트렁크에 있어요.（行李在後車廂裡。）</li>
+      <li><b>길</b> 路（gil）—— 길이 막혀요.（路上塞車。）</li>
+      <li><b>막히다</b> 塞住、堵住（ma-ki-da）—— 지금 길이 많이 막혀요?（現在路上很塞車嗎？）</li>
+      <li><b>천천히</b> 慢慢地（cheon-cheon-hi）—— 천천히 가 주세요.（請慢慢開。）</li>
+      <li><b>계산하다</b> 付款、結帳（gye-san-ha-da）—— 카드로 계산할게요.（我用卡付款。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>每句可以在「주세요」前面稍微停一下，例如「서울역으로／가 주세요」；問句「막혀요?」「드릴까요?」的句尾輕輕上揚，聽起來會更自然。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">오늘 택시를 탔어요? 😊</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 47 課</p></footer>
+</body>
+</html>
