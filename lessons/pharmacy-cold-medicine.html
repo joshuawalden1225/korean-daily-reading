@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 49 課 · 在藥局買感冒藥｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 49 課 · 2026-12-16</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">在藥局買感冒藥</p>
+    <h1>안녕하세요. 감기약 있어요?</h1>
+    <p>在藥局買感冒藥，學會說喉嚨痛、一直咳嗽，聽懂一天吃三次、飯後吃。</p>
+    <img class="hero-img" src="../assets/pharmacy-cold-medicine.jpg" alt="在藥局買感冒藥場景：女生捂著喉嚨站在藥局櫃檯前，藥師遞給她一盒感冒藥，粉彩卡通風格">
+    <div class="korean">
+      <p>안녕하세요. 감기약 있어요?</p>
+      <p>네, 있어요. 어디가 아프세요?</p>
+      <p>목이 아프고 기침이 나요.</p>
+      <p>이 약을 하루에 세 번 드세요.</p>
+      <p>밥을 먹은 후에 먹으면 돼요?</p>
+      <p>네, 식후에 드세요. 빨리 나으세요.</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/pharmacy-cold-medicine.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:20）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/pharmacy-cold-medicine.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>你好。有感冒藥嗎？</li>
+      <li>有的。您哪裡不舒服？</li>
+      <li>我喉嚨痛，而且一直咳嗽。</li>
+      <li>這種藥請一天吃三次。</li>
+      <li>吃完飯之後吃就可以了嗎？</li>
+      <li>對，請飯後吃。祝您早日康復。</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. -고（而且／並且）</h3>
+      <p>是什麼：把兩個狀態或動作連起來，相當於中文的「而且、又……又……」。句型結構：動詞／形容詞詞幹 + -고 + 另一句。短文例句：목이 아프고 기침이 나요.（我喉嚨痛，而且一直咳嗽。）再舉一例：배가 고프고 목이 말라요.（我肚子餓，而且口渴。）容易錯的地方：아프다 要先去掉 다，變成 아프고，不要說 아프다고；-다고 是另一種句型。</p>
+      <h3>2. -(으)면 돼요（……就可以了嗎？／……就行）</h3>
+      <p>是什麼：問「這樣做可以嗎」，或回答「這樣就行」，日常生活中非常常用。句型結構：動詞詞幹 + -(으)면 돼요（有尾音用 -으면 돼요，沒尾音用 -면 돼요）。短文例句：밥을 먹은 후에 먹으면 돼요?（吃完飯之後吃就可以了嗎？）再舉一例：여기에 앉으면 돼요?（我可以坐在這裡嗎？）容易錯的地方：먹다 有尾音 ㄱ，所以說 먹으면 돼요，不要說 먹면 돼요。</p>
+      <h3>3. -(으)세요（請……）</h3>
+      <p>是什麼：禮貌地請對方做某件事，藥師、店員、老師都很常用。句型結構：動詞詞幹 + -(으)세요（有尾音用 -으세요，沒尾音用 -세요）。短文例句：이 약을 하루에 세 번 드세요.（這種藥請一天吃三次。）再舉一例：물을 많이 드세요.（請多喝水。）容易錯的地方：吃／喝的尊敬說法是 드시다，所以是 드세요，不要說 먹으세요 給長輩或客人聽。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>감기약</b> 感冒藥（音近「감-기-약」）—— 감기약 있어요?（有感冒藥嗎？）</li>
+      <li><b>목</b> 喉嚨／脖子（音近「목」，尾音短促）—— 목이 아파요.（我喉嚨痛。）</li>
+      <li><b>기침</b> 咳嗽（音近「기-침」）—— 기침이 나요.（我一直咳嗽。）</li>
+      <li><b>아프다</b> 痛／不舒服（音近「아-프-다」）—— 머리가 아파요.（我頭痛。）</li>
+      <li><b>하루</b> 一天（音近「하-루」）—— 하루에 세 번 드세요.（請一天吃三次。）</li>
+      <li><b>식후</b> 飯後（音近「식-후」）—— 식후에 드세요.（請飯後吃。）</li>
+      <li><b>낫다</b> 痊癒／好起來（音近「낟-따」）—— 빨리 나으세요.（祝您早日康復。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>每句先在句號處停一停；「아프고」和「기침이」讀重一點；問句「먹으면 돼요?」句尾輕輕上揚，像在確認一樣。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">오늘 몸은 어때요? 😊</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 49 課</p></footer>
+</body>
+</html>
