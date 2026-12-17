@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 50 課 · 在飯店辦理入住｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 50 課 · 2026-12-17</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">在飯店辦理入住</p>
+    <h1>안녕하세요. 예약했어요. 이름은 오드리예요.</h1>
+    <p>在飯店辦理入住，學會說已經預約、問早餐幾點、Wi-Fi 是不是免費。</p>
+    <img class="hero-img" src="../assets/hotel-check-in.jpg" alt="在飯店辦理入住場景：女生拖著粉色小行李箱站在飯店櫃檯前，櫃檯人員微笑遞給她房卡，粉彩卡通風格">
+    <div class="korean">
+      <p>안녕하세요. 예약했어요. 이름은 오드리예요.</p>
+      <p>네, 확인했어요. 방은 삼 층에 있어요.</p>
+      <p>아침 식사는 몇 시예요?</p>
+      <p>아침 일곱 시부터 아홉 시까지예요.</p>
+      <p>와이파이는 무료예요?</p>
+      <p>네, 무료예요. 즐거운 여행 되세요.</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/hotel-check-in.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:21）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/hotel-check-in.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>你好。我已經預約了。我的名字是 Audrey。</li>
+      <li>好的，我確認到了。房間在三樓。</li>
+      <li>早餐是幾點？</li>
+      <li>早上七點到九點。</li>
+      <li>Wi-Fi 是免費的嗎？</li>
+      <li>對，是免費的。祝您旅途愉快。</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. -았/었어요（已經做了……／過去式）</h3>
+      <p>是什麼：表示事情已經發生或做完了，禮貌又簡單。句型結構：動詞詞幹 + -았어요／-었어요（하다 變成 했어요）。短文例句：예약했어요.（我已經預約了。）／확인했어요.（我確認到了。）再舉一例：어제 영화를 봤어요.（我昨天看了電影。）容易錯的地方：예약해요 是「我預約／正在預約」，예약했어요 才是「我已經預約了」，入住時要用過去式。</p>
+      <h3>2. -부터 -까지（從……到……）</h3>
+      <p>是什麼：表示時間或地點的起點和終點，相當於中文的「從……到……」。句型結構：起點 + 부터 + 終點 + 까지。短文例句：아침 일곱 시부터 아홉 시까지예요.（早上七點到九點。）再舉一例：월요일부터 금요일까지 일해요.（我星期一到星期五工作。）容易錯的地方：부터 是起點、까지 是終點，順序不要倒過來；兩個詞都不能漏掉。</p>
+      <h3>3. 名詞 + 은/는（主題助詞：說到……）</h3>
+      <p>是什麼：把要談的主題先提出來，相當於中文的「……呢／說到……」。句型結構：名詞有尾音 + 은；名詞沒尾音 + 는。短文例句：이름은 오드리예요.（我的名字是 Audrey。）／와이파이는 무료예요?（Wi-Fi 是免費的嗎？）再舉一例：오늘은 추워요.（今天很冷。）容易錯的地方：이름 有尾音 ㅁ，所以用 은；와이파이 沒尾音，所以用 는，不要混用。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>예약하다</b> 預約（發音提示：音近「예-약-하-다」，慢慢分開讀）—— 예약했어요.（我已經預約了。）</li>
+      <li><b>이름</b> 名字（發音提示：音近「이-름」，尾音 ㅁ 輕輕收住）—— 이름은 오드리예요.（我的名字是 Audrey。）</li>
+      <li><b>확인하다</b> 確認（發音提示：音近「화-긴-하-다」）—— 확인했어요.（我確認到了。）</li>
+      <li><b>층</b> 樓層（發音提示：音近「층」，嘴唇不要張太開）—— 방은 삼 층에 있어요.（房間在三樓。）</li>
+      <li><b>아침 식사</b> 早餐（發音提示：音近「아-침 식-사」）—— 아침 식사는 몇 시예요?（早餐是幾點？）</li>
+      <li><b>무료</b> 免費（發音提示：音近「무-료」）—— 와이파이는 무료예요?（Wi-Fi 是免費的嗎？）</li>
+      <li><b>여행</b> 旅行（發音提示：音近「여-행」）—— 즐거운 여행 되세요.（祝您旅途愉快。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>每句讀完停一停；「일곱 시부터 아홉 시까지」把 일곱 和 아홉 稍微重讀；問句 몇 시예요? 和 무료예요? 句尾輕輕上揚。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">여행을 좋아해요? 😊（妳喜歡旅行嗎？試著回答：네, 좋아해요. 或 아니요, 안 좋아해요.）</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 50 課</p></footer>
+</body>
+</html>
