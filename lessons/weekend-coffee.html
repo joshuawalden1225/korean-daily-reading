@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 51 課 · 約朋友週末見面｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 51 課 · 2026-12-18</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">約朋友週末見面</p>
+    <h1>안녕하세요. 주말에 시간 있어요?</h1>
+    <p>約朋友週末見面，學會問週末有沒有時間、提議一起喝咖啡、約好三點在地鐵站前的咖啡店見。</p>
+    <img class="hero-img" src="../assets/weekend-coffee.jpg" alt="約朋友週末見面場景：兩位女生在溫馨的咖啡店裡喝咖啡聊天，窗外看得到地鐵站入口，粉彩卡通風格">
+    <div class="korean">
+      <p>안녕하세요. 주말에 시간 있어요?</p>
+      <p>네, 토요일 오후에 시간 있어요.</p>
+      <p>우리 같이 커피 마실까요?</p>
+      <p>좋아요. 세 시에 카페에서 만나요.</p>
+      <p>카페가 어디에 있어요?</p>
+      <p>지하철역 앞에 있어요. 늦지 마세요.</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/weekend-coffee.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:20）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/weekend-coffee.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>你好。週末有時間嗎？</li>
+      <li>有，星期六下午有時間。</li>
+      <li>我們一起喝咖啡好嗎？</li>
+      <li>好啊。三點在咖啡店見面吧。</li>
+      <li>咖啡店在哪裡？</li>
+      <li>在地鐵站前面。請不要遲到。</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. -(으)ㄹ까요?（我們……好嗎？／要不要……？）</h3>
+      <p>是什麼：向對方提出建議，問對方覺得怎麼樣，語氣很友善。句型結構：動詞詞幹沒尾音 + -ㄹ까요?；動詞詞幹有尾音 + -을까요?。短文例句：우리 같이 커피 마실까요?（我們一起喝咖啡好嗎？）再舉一例：우리 같이 영화 볼까요?（我們一起看電影好嗎？）容易錯的地方：마시다 沒尾音，所以說 마실까요；먹다 有尾音 ㄱ，所以說 먹을까요，不要混用。</p>
+      <h3>2. -에 和 -에서（在……／在……做……）</h3>
+      <p>是什麼：-에 表示時間或東西所在的位置；-에서 表示做某件事的地點。句型結構：時間／位置 + 에；活動地點 + 에서。短文例句：세 시에 카페에서 만나요.（三點在咖啡店見面。）／지하철역 앞에 있어요.（在地鐵站前面。）再舉一例：집에서 공부해요.（我在家讀書。）容易錯的地方：說「在咖啡店見面」要用 카페에서，不要用 카페에；但說「咖啡店在地鐵站前面」這種位置，就要用 앞에。</p>
+      <h3>3. -지 마세요（請不要……）</h3>
+      <p>是什麼：禮貌地請對方不要做某件事。句型結構：動詞詞幹 + -지 마세요。短文例句：늦지 마세요.（請不要遲到。）再舉一例：여기에서 사진을 찍지 마세요.（請不要在這裡拍照。）容易錯的地方：늦다 要先去掉 다，變成 늦지 마세요，不要說 늦다지 마세요。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>주말</b> 週末（發音提示：音近「주-말」，尾音 ㄹ 輕輕收住）—— 주말에 시간 있어요?（週末有時間嗎？）</li>
+      <li><b>토요일</b> 星期六（發音提示：音近「토-요-일」）—— 토요일 오후에 시간 있어요.（星期六下午有時間。）</li>
+      <li><b>오후</b> 下午（發音提示：音近「오-후」）—— 오후 세 시에 만나요.（下午三點見面。）</li>
+      <li><b>같이</b> 一起（發音提示：讀音近「가-치」，ㅌ 和 이 連起來讀）—— 우리 같이 커피 마실까요?（我們一起喝咖啡好嗎？）</li>
+      <li><b>마시다</b> 喝（發音提示：音近「마-시-다」）—— 커피를 마셔요.（我喝咖啡。）</li>
+      <li><b>만나다</b> 見面（發音提示：音近「만-나-다」）—— 카페에서 만나요.（在咖啡店見面。）</li>
+      <li><b>지하철역</b> 地鐵站（發音提示：音近「지-하-철-역」，慢慢分開讀）—— 지하철역 앞에 있어요.（在地鐵站前面。）</li>
+      <li><b>앞</b> 前面（發音提示：音近「압」，尾音短促）—— 역 앞에 있어요.（在車站前面。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>每句先在逗號和句號處停一停；「주말에 시간 있어요?」和「마실까요?」句尾輕輕上揚；「세 시에」和「카페에서」可以讀得稍微清楚一點，方便記住時間和地點。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">주말에 뭐 해요?（週末你會做什麼？試著用一句簡單韓語回覆我吧。）</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 51 課</p></footer>
+</body>
+</html>
