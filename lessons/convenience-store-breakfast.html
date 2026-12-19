@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 52 課 · 在便利商店買早餐｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 52 課 · 2026-12-19</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">在便利商店買早餐</p>
+    <h1>안녕하세요. 오늘 아침에 먹을 우유하고 빵을 사고 싶어요.</h1>
+    <p>在便利商店買早餐，學會說想買牛奶和麵包、問一共多少錢、要一個小袋子並用卡結帳。</p>
+    <img class="hero-img" src="../assets/convenience-store-breakfast.jpg" alt="在便利商店買早餐場景：女生在便利商店拿著牛奶和麵包，店員在櫃檯微笑結帳，架上有麵包、冰箱裡有牛奶，粉彩卡通風格">
+    <div class="korean">
+      <p>안녕하세요. 오늘 아침에 먹을 우유하고 빵을 사고 싶어요.</p>
+      <p>우유는 저쪽 냉장고에 있어요. 빵은 여기 선반에 있어요.</p>
+      <p>감사합니다. 이 빵하고 우유는 모두 얼마예요?</p>
+      <p>모두 오천 원이에요. 봉투도 필요하세요?</p>
+      <p>네, 작은 봉투 하나 주세요. 카드로 계산할게요.</p>
+      <p>네, 알겠습니다. 좋은 하루 보내세요.</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/convenience-store-breakfast.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:30）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/convenience-store-breakfast.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>你好。我想買今天早上要吃的牛奶和麵包。</li>
+      <li>牛奶在那邊的冰箱裡。麵包在這裡的架子上。</li>
+      <li>謝謝。這個麵包和牛奶一共多少錢？</li>
+      <li>一共五千韓元。您也需要袋子嗎？</li>
+      <li>需要，請給我一個小袋子。我用卡結帳。</li>
+      <li>好的，我知道了。祝您有美好的一天。</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. -고 싶어요（想做……）</h3>
+      <p>是什麼：表示自己想做某件事，是日常生活中很常用的說法。句型結構：動詞詞幹 + -고 싶어요。短文例句：우유하고 빵을 사고 싶어요.（我想買牛奶和麵包。）再舉一例：오늘은 집에서 쉬고 싶어요.（我今天想在家休息。）容易錯的地方：사다 要去掉 다，變成 사고 싶어요，不要說 사다 고 싶어요。</p>
+      <h3>2. 名詞 + 하고（和……／跟……）</h3>
+      <p>是什麼：把兩個名詞連在一起，相當於中文的「和」。句型結構：名詞 + 하고 + 名詞。短文例句：이 빵하고 우유는 모두 얼마예요?（這個麵包和牛奶一共多少錢？）再舉一例：사과하고 바나나를 주세요.（請給我蘋果和香蕉。）容易錯的地方：하고 放在第一個名詞後面，說 빵하고 우유，不要說 빵 우유하고。</p>
+      <h3>3. -(으)ㄹ게요（我來……／我會……）</h3>
+      <p>是什麼：表示自己決定要做某件事，常用在結帳或答應別人時。句型結構：動詞詞幹沒尾音 + -ㄹ게요；動詞詞幹有尾音 + -을게요。短文例句：카드로 계산할게요.（我用卡結帳。）再舉一例：제가 문을 열게요.（我來開門。）容易錯的地方：계산하다 沒尾音，所以說 계산할게요；먹다 有尾音 ㄱ，所以說 먹을게요。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>우유</b> 牛奶（發音提示：音近「우-유」，兩個音都讀得圓潤一點）—— 우유는 저쪽 냉장고에 있어요.（牛奶在那邊的冰箱裡。）</li>
+      <li><b>빵</b> 麵包（發音提示：音近「빵」，開頭是緊一點的 ㅃ）—— 빵은 여기 선반에 있어요.（麵包在這裡的架子上。）</li>
+      <li><b>냉장고</b> 冰箱（發音提示：音近「냉-장-고」）—— 냉장고에 우유가 있어요.（冰箱裡有牛奶。）</li>
+      <li><b>얼마예요?</b> 多少錢？（發音提示：音近「얼-마-예-요」，句尾輕輕上揚）—— 이 빵은 얼마예요?（這個麵包多少錢？）</li>
+      <li><b>봉투</b> 袋子（發音提示：音近「봉-투」）—— 작은 봉투 하나 주세요.（請給我一個小袋子。）</li>
+      <li><b>계산하다</b> 結帳、付款（發音提示：音近「계-산-하-다」）—— 카드로 계산할게요.（我用卡結帳。）</li>
+      <li><b>저쪽</b> 那邊（發音提示：音近「저-쪽」）—— 우유는 저쪽에 있어요.（牛奶在那邊。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>每句先在逗號和句號處停一停；「사고 싶어요」和「계산할게요」可以稍微重讀；問句「얼마예요?」和「필요하세요?」句尾輕輕上揚，像在禮貌地提問。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">오늘 아침에 무엇을 먹고 싶어요?（你今天早上想吃什麼？試著用韓語回答我吧！）</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 52 課</p></footer>
+</body>
+</html>
