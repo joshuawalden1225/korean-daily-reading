@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 53 課 · 打電話預約餐廳｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 53 課 · 2026-12-20</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">打電話預約餐廳</p>
+    <h1>여보세요, 안녕하세요. 오늘 저녁에 예약하고 싶어요.</h1>
+    <p>打電話預約餐廳，學會說想預約今天晚上、回答幾位幾點到、請對方準備靠窗的位子。</p>
+    <img class="hero-img" src="../assets/phone-restaurant-reservation.jpg" alt="打電話預約餐廳場景：女生坐在家裡沙發上打電話，旁邊想像著餐廳靠窗的雙人桌，粉彩卡通風格">
+    <div class="korean">
+      <p>여보세요, 안녕하세요. 오늘 저녁에 예약하고 싶어요.</p>
+      <p>네, 몇 명이세요? 몇 시에 오세요?</p>
+      <p>두 명이에요. 일곱 시에 갈게요.</p>
+      <p>네, 창가 자리로 준비할게요.</p>
+      <p>감사합니다. 이름은 오드리예요.</p>
+      <p>네, 이따가 뵙겠습니다.</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/phone-restaurant-reservation.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:22）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/phone-restaurant-reservation.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>喂，您好。我想預約今天晚上的位子。</li>
+      <li>好的，請問幾位？幾點到？</li>
+      <li>兩位。我七點過去。</li>
+      <li>好的，我會為您準備靠窗的位子。</li>
+      <li>謝謝。名字是 Audrey。</li>
+      <li>好的，待會兒見。</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. 몇 + 量詞（幾……？）</h3>
+      <p>是什麼：問數量或時間時用「몇」，後面要接量詞，是打電話預約時最常用的問法。句型結構：몇 + 명（幾位／幾個人）；몇 + 시（幾點）。短文例句：몇 명이세요? 몇 시에 오세요?（請問幾位？幾點到？）再舉一例：사과 몇 개 주세요?（請給我幾個蘋果？——問對方要幾個時也可以這樣說。）容易錯的地方：몇 後面不能直接空著，要說 몇 명、몇 시，不要只說 몇이에요。</p>
+      <h3>2. 名詞 + 이에요／예요（是……）</h3>
+      <p>是什麼：禮貌地說「是……」，用來說人數、名字等。句型結構：名詞有尾音 + 이에요；名詞沒尾音 + 예요。短文例句：두 명이에요.（兩位。）／이름은 오드리예요.（名字是 Audrey。）再舉一例：저는 학생이에요.（我是學生。）容易錯的地方：명 有尾音 ㅇ，所以說 명이에요；오드리 沒尾音，所以說 오드리예요，不要混用。</p>
+      <h3>3. 名詞 + (으)로（以……／用……／往……）</h3>
+      <p>是什麼：表示選擇哪一種、往哪個方向，這裡是「準備成靠窗的位子」。句型結構：名詞沒尾音或尾音是 ㄹ + 로；名詞有其他尾音 + 으로。短文例句：창가 자리로 준비할게요.（我會準備靠窗的位子。）再舉一例：카드로 계산할게요.（我用卡結帳。）容易錯的地方：자리 沒尾音，所以說 자리로；집 有尾音 ㅂ，說「往家裡」要說 집으로。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>여보세요</b> 喂（接電話時說）（發音提示：音近「여-보-세-요」，句尾輕輕上揚）—— 여보세요, 안녕하세요.（喂，您好。）</li>
+      <li><b>예약하다</b> 預約（發音提示：音近「예-약-하-다」）—— 오늘 저녁에 예약하고 싶어요.（我想預約今天晚上的位子。）</li>
+      <li><b>저녁</b> 晚上／晚餐（發音提示：音近「저-녁」，尾音 ㄱ 輕輕收住）—— 오늘 저녁에 갈게요.（我今天晚上過去。）</li>
+      <li><b>몇 명</b> 幾位／幾個人（發音提示：몇 讀音近「몇」，尾音 ㅊ 輕輕帶過）—— 몇 명이세요?（請問幾位？）</li>
+      <li><b>창가</b> 窗邊／靠窗（發音提示：音近「창-가」）—— 창가 자리로 준비할게요.（我會準備靠窗的位子。）</li>
+      <li><b>자리</b> 位子／座位（發音提示：音近「자-리」）—— 창가 자리가 좋아요.（靠窗的位子很好。）</li>
+      <li><b>준비하다</b> 準備（發音提示：音近「준-비-하-다」）—— 자리로 준비할게요.（我會把位子準備好。）</li>
+      <li><b>이따가</b> 待會兒（發音提示：音近「이-따-가」）—— 이따가 뵙겠습니다.（待會兒見。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>每句先在逗號和句號處停一停再讀；몇 명이세요? 和 몇 시에 오세요? 是問句，句尾要輕輕揚起；예약하고 싶어요 裡的 예약 可以讀得清楚一點、稍微重讀。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">오늘 저녁에 무엇을 먹고 싶어요?（你今天晚上想吃什麼？試著用一句簡單韓語回答我吧！）</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 53 課</p></footer>
+</body>
+</html>
