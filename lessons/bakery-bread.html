@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 56 課 · 在麵包店買麵包｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 56 課 · 2026-12-23</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">在麵包店買麵包</p>
+    <h1>안녕하세요. 이 빵은 얼마예요?</h1>
+    <p>在麵包店買麵包，學會問多少錢、要兩個麵包和一瓶溫牛奶、用信用卡結帳。</p>
+    <img class="hero-img" src="../assets/bakery-bread.jpg" alt="在麵包店買麵包場景：女生捧著兩個剛出爐的麵包站在櫃檯前，店員微笑遞給她一瓶溫牛奶，架上擺滿金黃麵包，粉彩卡通風格">
+    <div class="korean">
+      <p>안녕하세요. 이 빵은 얼마예요?</p>
+      <p>삼천 원이에요. 오늘 만든 빵이에요.</p>
+      <p>맛있어 보여요. 두 개 주세요.</p>
+      <p>따뜻한 우유도 한 병 주세요.</p>
+      <p>네, 봉투 필요하세요?</p>
+      <p>아니요, 괜찮아요. 카드로 계산할게요.</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/bakery-bread.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:19）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/bakery-bread.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>您好。這個麵包多少錢？</li>
+      <li>三千韓元。是今天做的麵包。</li>
+      <li>看起來很好吃。請給我兩個。</li>
+      <li>也請給我一瓶溫牛奶。</li>
+      <li>好的，您需要袋子嗎？</li>
+      <li>不用，沒關係。我用信用卡結帳。</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. 名詞 + 은/는 얼마예요?（……多少錢？）</h3>
+      <p>是什麼：問價錢時最常用的說法，買東西時直接用就可以。句型結構：名詞有尾音 + 은 얼마예요?；名詞沒尾音 + 는 얼마예요?。短文例句：이 빵은 얼마예요?（這個麵包多少錢？）再舉一例：이 우유는 얼마예요?（這瓶牛奶多少錢？）容易錯的地方：빵 有尾音 ㅇ，所以說 빵은；우유 沒尾音，所以說 우유는，不要混用。</p>
+      <h3>2. 名詞 + 도（也……）</h3>
+      <p>是什麼：表示「也、還要」時，在名詞後面加 도，代替 은/는 或 이/가。句型結構：名詞 + 도 + 動詞。短文例句：따뜻한 우유도 한 병 주세요.（也請給我一瓶溫牛奶。）再舉一例：물도 주세요.（也請給我水。）容易錯的地方：加了 도 就不用再加 은/는，說 우유도，不要說 우유는도。</p>
+      <h3>3. 名詞 + (으)로 계산할게요（用……結帳）</h3>
+      <p>是什麼：說自己要用什麼方式付錢時，用「(으)로 계산할게요」。句型結構：名詞有尾音 + 으로 계산할게요；名詞沒尾音或以 ㄹ 結尾 + 로 계산할게요。短文例句：카드로 계산할게요.（我用信用卡結帳。）再舉一例：현금으로 계산할게요.（我用現金結帳。）容易錯的地方：카드 沒尾音，所以說 카드로；현금 有尾音 ㅁ，所以說 현금으로，不要混用。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>빵</b> 麵包（發音提示：音近「빵」，尾音 ㅇ 輕輕收住）—— 이 빵은 얼마예요?（這個麵包多少錢？）</li>
+      <li><b>오늘</b> 今天（發音提示：音近「오-늘」）—— 오늘 만든 빵이에요.（是今天做的麵包。）</li>
+      <li><b>맛있어 보여요</b> 看起來很好吃（發音提示：音近「마-시-써 보-여-요」）—— 맛있어 보여요.（看起來很好吃。）</li>
+      <li><b>두 개</b> 兩個（發音提示：音近「두 개」）—— 두 개 주세요.（請給我兩個。）</li>
+      <li><b>따뜻한</b> 溫暖的／溫的（發音提示：音近「따-뜨-한」）—— 따뜻한 우유도 주세요.（也請給我溫牛奶。）</li>
+      <li><b>우유</b> 牛奶（發音提示：音近「우-유」）—— 우유 한 병 주세요.（請給我一瓶牛奶。）</li>
+      <li><b>봉투</b> 袋子（發音提示：音近「봉-투」）—— 봉투 필요하세요?（您需要袋子嗎？）</li>
+      <li><b>계산하다</b> 結帳／計算（發音提示：音近「계-산-하-다」）—— 카드로 계산할게요.（我用信用卡結帳。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>每句先停一下再讀下一句；「이 빵은 얼마예요?」裡重讀 빵，問句句尾輕輕往上揚；「두 개 주세요」把 두 개 讀清楚，不要連得太快。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">빵 좋아해요? 우유도 좋아해요?（您喜歡麵包嗎？也喜歡牛奶嗎？試著用韓語回答我吧！）</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 56 課</p></footer>
+</body>
+</html>
