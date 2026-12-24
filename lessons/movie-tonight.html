@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 57 課 · 約朋友今晚看電影｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 57 課 · 2026-12-24</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">約朋友今晚看電影</p>
+    <h1>안녕하세요. 오늘 저녁에 시간 있어요?</h1>
+    <p>約朋友今晚看電影，學會問今晚有沒有時間、提議一起看電影、約六點半在電影院前面見面。</p>
+    <img class="hero-img" src="../assets/movie-tonight.jpg" alt="約朋友今晚看電影場景：兩位女生傍晚在粉色電影院門口見面，一位揮手拿著電影票和爆米花，旁邊小桌上有兩杯熱茶，粉彩卡通風格">
+    <div class="korean">
+      <p>안녕하세요. 오늘 저녁에 시간 있어요?</p>
+      <p>네, 시간 있어요. 무슨 일이에요?</p>
+      <p>우리 같이 영화 볼까요? 저녁 일곱 시에 시작해요.</p>
+      <p>좋아요. 그럼 여섯 시 반에 극장 앞에서 만나요.</p>
+      <p>네, 좋아요. 영화 끝나고 따뜻한 차도 마셔요.</p>
+      <p>좋아요. 늦지 않을게요. 이따가 봐요!</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/movie-tonight.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:26）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/movie-tonight.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>您好。今天晚上您有時間嗎？</li>
+      <li>有，我有時間。有什麼事嗎？</li>
+      <li>我們一起看電影好嗎？晚上七點開始。</li>
+      <li>好。那麼六點半在電影院前面見面吧。</li>
+      <li>好啊。電影結束後，我們也喝熱茶吧。</li>
+      <li>好。我不會遲到的。待會兒見！</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. 名詞 + 있어요 / 없어요（有……／沒有……）</h3>
+      <p>是什麼：說自己有或沒有時間、東西時，用 있어요 和 없어요。句型結構：名詞 + 있어요（有）；名詞 + 없어요（沒有）。短文例句：오늘 저녁에 시간 있어요?（今天晚上您有時間嗎？）再舉一例：지금 돈 없어요.（我現在沒有錢。）容易錯的地方：回答「沒有」要用 없어요，不要說 안 있어요。</p>
+      <h3>2. 動詞 + (으)ㄹ까요?（我們……好嗎？）</h3>
+      <p>是什麼：提議一起做某件事、問對方意見時用。句型結構：動詞詞幹以母音結尾 + ㄹ까요?；以子音結尾 + 을까요?。短文例句：우리 같이 영화 볼까요?（我們一起看電影好嗎？）再舉一例：우리 같이 커피 마실까요?（我們一起喝咖啡好嗎？）容易錯的地方：보다 去掉 다 再加 ㄹ까요，是 볼까요，不要說 보을까요。</p>
+      <h3>3. 時間 + 에（在幾點……）</h3>
+      <p>是什麼：說某件事在幾點開始、幾點見面時，時間後面加 에；반 是「半點」的意思。句型結構：幾點 + 에 + 動詞；幾點 + 반 + 에（幾點半）。短文例句：여섯 시 반에 극장 앞에서 만나요.（六點半在電影院前面見面。）再舉一例：아침 여덟 시에 일어나요.（我早上八點起床。）容易錯的地方：幾點鐘要用固有數詞 한 시、두 시、여섯 시、일곱 시，不要用 일 시、이 시。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>오늘 저녁</b> 今天晚上（發音提示：音近「오-늘 저-녁」）—— 오늘 저녁에 시간 있어요?（今天晚上您有時間嗎？）</li>
+      <li><b>시간</b> 時間（發音提示：音近「시-간」）—— 네, 시간 있어요.（有，我有時間。）</li>
+      <li><b>같이</b> 一起（發音提示：音近「가-치」）—— 우리 같이 영화 볼까요?（我們一起看電影好嗎？）</li>
+      <li><b>영화</b> 電影（發音提示：音近「영-화」）—— 영화 끝나고 차도 마셔요.（電影結束後也喝茶吧。）</li>
+      <li><b>시작하다</b> 開始（發音提示：音近「시-작-하-다」）—— 저녁 일곱 시에 시작해요.（晚上七點開始。）</li>
+      <li><b>극장</b> 電影院／劇場（發音提示：音近「극-장」）—— 극장 앞에서 만나요.（在電影院前面見面。）</li>
+      <li><b>앞에서</b> 在前面（發音提示：音近「아-페-서」）—— 극장 앞에서 만나요.（在電影院前面見面。）</li>
+      <li><b>늦다</b> 遲到（發音提示：늦지 音近「늗-지」）—— 늦지 않을게요.（我不會遲到的。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>每一行讀完先停一下；「영화 볼까요?」裡重讀 영화，問句句尾輕輕往上揚；「여섯 시 반」把時間讀清楚，不要連得太快。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">오늘 저녁에 영화 보고 싶어요?（您今晚想看電影嗎？試著用韓語回答我吧！）</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 57 課</p></footer>
+</body>
+</html>
