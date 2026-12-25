@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 58 課 · 在超市買水果｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 58 課 · 2026-12-25</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">在超市買水果</p>
+    <h1>안녕하세요. 오늘 맛있는 사과하고 배 있어요?</h1>
+    <p>在超市買水果，學會問有沒有好吃的蘋果和梨、說要三個蘋果兩個梨和一瓶牛奶、問全部多少錢。</p>
+    <img class="hero-img" src="../assets/supermarket-fruit.jpg" alt="在超市買水果場景：女生提著購物籃站在水果區，籃裡有紅蘋果和黃梨，店員微笑站在新鮮水果和牛奶旁，粉彩卡通風格">
+    <div class="korean">
+      <p>안녕하세요. 오늘 맛있는 사과하고 배 있어요?</p>
+      <p>네, 여기 있어요. 아주 싱싱하고 달아요.</p>
+      <p>좋아요. 사과 세 개하고 배 두 개 주세요.</p>
+      <p>네, 알겠어요. 다른 것도 필요해요?</p>
+      <p>네, 우유도 한 병 주세요. 모두 얼마예요?</p>
+      <p>모두 만 원이에요. 여기 있어요. 감사합니다!</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/supermarket-fruit.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:26）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/supermarket-fruit.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>您好。今天有好吃的蘋果和梨嗎？</li>
+      <li>有，在這裡。非常新鮮，而且很甜。</li>
+      <li>好。請給我三個蘋果和兩個梨。</li>
+      <li>好，知道了。還需要其他東西嗎？</li>
+      <li>需要，也請給我一瓶牛奶。全部多少錢？</li>
+      <li>全部一萬韓元。給您。謝謝！</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. 名詞 + 하고 + 名詞（……和……）</h3>
+      <p>是什麼：把兩個名詞連在一起，口語裡最常用 하고。句型結構：名詞 + 하고 + 名詞。短文例句：오늘 맛있는 사과하고 배 있어요?（今天有好吃的蘋果和梨嗎？）再舉一例：커피하고 빵 주세요.（請給我咖啡和麵包。）容易錯的地方：하고 前面的名詞不要再加 을/를，例如不要說 사과를하고 배。</p>
+      <h3>2. 名詞 + 固有數詞 + 개 / 병（幾個／幾瓶）</h3>
+      <p>是什麼：數東西的個數用 개，數瓶裝的東西用 병，數字要用固有數詞。句型結構：名詞 + 한/두/세/네 + 개（個）；名詞 + 한/두/세/네 + 병（瓶）。短文例句：사과 세 개하고 배 두 개 주세요.（請給我三個蘋果和兩個梨。）再舉一例：물 두 병 주세요.（請給我兩瓶水。）容易錯的地方：「一個、一瓶」要用 한 개、한 병，不要用 일 개、일 병。</p>
+      <h3>3. 얼마예요?（多少錢？）</h3>
+      <p>是什麼：買東西問價錢時用 얼마예요?，回答價錢用「金額 + 원이에요」。句型結構：모두 얼마예요?（全部多少錢？）；모두 + 金額 + 원이에요（全部……韓元）。短文例句：모두 얼마예요?（全部多少錢？）모두 만 원이에요.（全部一萬韓元。）再舉一例：이거 얼마예요?（這個多少錢？）容易錯的地方：正確寫法是 얼마예요，不要寫成 얼마에요。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>사과</b> 蘋果（發音提示：音近「사-과」）—— 사과 세 개 주세요.（請給我三個蘋果。）</li>
+      <li><b>배</b> 梨（發音提示：音近「배」，一個音節讀完）—— 배 두 개 주세요.（請給我兩個梨。）</li>
+      <li><b>맛있다</b> 好吃（發音提示：맛있는 音近「마-신-는」）—— 맛있는 사과 있어요?（有好吃的蘋果嗎？）</li>
+      <li><b>싱싱하다</b> 新鮮（發音提示：싱싱하고 音近「싱-싱-하-고」）—— 아주 싱싱하고 달아요.（非常新鮮，而且很甜。）</li>
+      <li><b>달다</b> 甜（發音提示：달아요 音近「다-라-요」）—— 이 배는 달아요.（這個梨很甜。）</li>
+      <li><b>우유</b> 牛奶（發音提示：音近「우-유」）—— 우유도 한 병 주세요.（也請給我一瓶牛奶。）</li>
+      <li><b>필요하다</b> 需要（發音提示：필요해요 音近「피-료-해-요」）—— 다른 것도 필요해요?（還需要其他東西嗎？）</li>
+      <li><b>모두</b> 全部（發音提示：音近「모-두」）—— 모두 만 원이에요.（全部一萬韓元。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>每一行讀完先停一下；「사과 세 개하고 배 두 개」把數字 세、두 讀清楚、稍微重讀；「얼마예요?」問句句尾輕輕往上揚。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">오늘 사과 먹고 싶어요?（您今天想吃蘋果嗎？試著用韓語回答我吧！）</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 58 課</p></footer>
+</body>
+</html>
