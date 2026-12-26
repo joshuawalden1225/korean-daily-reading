@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 59 課 · 週六在家做晚餐｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 59 課 · 2026-12-26</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">週六在家做晚餐</p>
+    <h1>오늘은 토요일이에요. 집에서 저녁을 만들어요.</h1>
+    <p>週六在家做晚餐，學會說先洗米煮飯、接著炒雞蛋和蔬菜、也煮湯拿泡菜，最後一起開動。</p>
+    <img class="hero-img" src="../assets/saturday-dinner-home.jpg" alt="週六在家做晚餐場景：女生在溫馨的廚房裡洗米，爐上有炒雞蛋蔬菜和冒著熱氣的湯，桌上放著泡菜，粉彩卡通風格">
+    <div class="korean">
+      <p>오늘은 토요일이에요. 집에서 저녁을 만들어요.</p>
+      <p>먼저 쌀을 씻고 밥을 해요.</p>
+      <p>그다음에 계란하고 채소를 볶아요.</p>
+      <p>국도 끓이고 김치도 꺼내요.</p>
+      <p>맛있는 냄새가 나요. 배가 고파요.</p>
+      <p>이제 같이 먹어요. 정말 맛있어요!</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/saturday-dinner-home.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:23）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/saturday-dinner-home.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>今天是星期六。在家裡做晚餐。</li>
+      <li>先洗米，然後煮飯。</li>
+      <li>接著炒雞蛋和蔬菜。</li>
+      <li>也煮湯，也把泡菜拿出來。</li>
+      <li>傳來好吃的香味。肚子餓了。</li>
+      <li>現在一起吃吧。真的很好吃！</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. 場所 + 에서（在……做某事）</h3>
+      <p>是什麼：表示動作發生的場所，放在場所名詞後面。句型結構：場所 + 에서 + 動詞。短文例句：집에서 저녁을 만들어요.（在家裡做晚餐。）再舉一例：학교에서 한국어를 공부해요.（在學校學韓語。）容易錯的地方：表示「去某個地方」用 에，例如 집에 가요（回家）；表示「在某個地方做事」才用 에서。</p>
+      <h3>2. 먼저 / 그다음에（先……，接著……）</h3>
+      <p>是什麼：說做事的順序時，先說 먼저，下一步說 그다음에。句型結構：먼저 + 第一步。그다음에 + 下一步。短文例句：먼저 쌀을 씻고 밥을 해요. 그다음에 계란하고 채소를 볶아요.（先洗米煮飯。接著炒雞蛋和蔬菜。）再舉一例：먼저 손을 씻어요. 그다음에 밥을 먹어요.（先洗手。接著吃飯。）容易錯的地方：그다음에 要連在一起說，不要拆成 그 다음 에。</p>
+      <h3>3. 名詞 + 도（也……）</h3>
+      <p>是什麼：表示「也」，放在名詞後面，取代原本的 은/는 或 을/를。句型結構：名詞 + 도 + 動詞。短文例句：국도 끓이고 김치도 꺼내요.（也煮湯，也把泡菜拿出來。）再舉一例：저도 배가 고파요.（我肚子也餓了。）容易錯的地方：加了 도 就不要再加 을/를，例如不要說 국을도。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>토요일</b> 星期六（發音提示：音近「토-요-일」）—— 오늘은 토요일이에요.（今天是星期六。）</li>
+      <li><b>저녁</b> 晚餐（發音提示：音近「저-녁」）—— 저녁을 만들어요.（做晚餐。）</li>
+      <li><b>만들다</b> 做、製作（發音提示：만들어요 音近「만-드-러-요」）—— 집에서 저녁을 만들어요.（在家裡做晚餐。）</li>
+      <li><b>쌀</b> 米（發音提示：音近「쌀」，一個音節讀完）—— 먼저 쌀을 씻어요.（先洗米。）</li>
+      <li><b>계란</b> 雞蛋（發音提示：音近「계-란」）—— 계란을 볶아요.（炒雞蛋。）</li>
+      <li><b>채소</b> 蔬菜（發音提示：音近「채-소」）—— 채소를 볶아요.（炒蔬菜。）</li>
+      <li><b>볶다</b> 炒（發音提示：볶아요 音近「보-까-요」）—— 계란하고 채소를 볶아요.（炒雞蛋和蔬菜。）</li>
+      <li><b>배가 고프다</b> 肚子餓（發音提示：배가 고파요 音近「배-가 고-파-요」）—— 저는 배가 고파요.（我肚子餓了。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>每一行讀完先停一下；「먼저」和「그다음에」稍微重讀，聽出先後順序；最後一句「정말 맛있어요!」語氣開心一點，句尾自然放下。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">오늘 집에서 저녁을 만들어요?（您今天會在家裡做晚餐嗎？試著用韓語回答我吧！）</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 59 課</p></footer>
+</body>
+</html>
