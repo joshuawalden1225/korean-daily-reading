@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 60 課 · 週日在公園散步｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 60 課 · 2026-12-27</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">週日在公園散步</p>
+    <h1>오늘은 일요일이에요. 날씨가 맑아요.</h1>
+    <p>週日在公園散步，學會說天氣晴朗、早上去公園、一邊慢慢走一邊聽音樂、回到家喝一杯溫暖的茶。</p>
+    <img class="hero-img" src="../assets/sunday-park-walk.jpg" alt="週日在公園散步場景：女生戴著耳機在晴朗的公園小路上慢慢走，兩旁有很多綠樹和花，微風吹過，粉彩卡通風格">
+    <div class="korean">
+      <p>오늘은 일요일이에요. 날씨가 맑아요.</p>
+      <p>아침에 공원에 가요.</p>
+      <p>공원에는 나무가 많아요.</p>
+      <p>천천히 걸으면서 음악을 들어요.</p>
+      <p>바람이 시원하고 기분이 좋아요.</p>
+      <p>집에 돌아와서 따뜻한 차를 마셔요.</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/sunday-park-walk.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:19）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/sunday-park-walk.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>今天是星期日。天氣晴朗。</li>
+      <li>早上去公園。</li>
+      <li>公園裡有很多樹。</li>
+      <li>一邊慢慢走，一邊聽音樂。</li>
+      <li>風很涼爽，心情很好。</li>
+      <li>回到家後，喝一杯溫暖的茶。</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. 場所 + 에 가요（去某個地方）</h3>
+      <p>是什麼：表示移動的目的地，放在場所名詞後面。句型結構：場所 + 에 가요。短文例句：아침에 공원에 가요.（早上去公園。）再舉一例：학교에 가요.（去學校。）容易錯的地方：表示「去」用 에；表示「在某個地方做事」用 에서，例如 공원에서 걸어요（在公園散步）。</p>
+      <h3>2. 形容詞 / 動詞 + 고（又……，而且……）</h3>
+      <p>是什麼：把兩個狀態或動作連起來，相當於中文的「又……又……」或「而且」。句型結構：形容詞詞幹 + 고 + 下一句。短文例句：바람이 시원하고 기분이 좋아요.（風很涼爽，心情很好。）再舉一例：날씨가 맑고 따뜻해요.（天氣晴朗又溫暖。）容易錯的地方：-고 前面不要再加 요，例如不要說 시원해요고，要說 시원하고。</p>
+      <h3>3. 動詞 + 아서 / 어서（做完之後，接著……）</h3>
+      <p>是什麼：表示前一個動作完成後，再做下一個動作。句型結構：動詞詞幹 + 아서 / 어서 + 下一個動作。短文例句：집에 돌아와서 따뜻한 차를 마셔요.（回到家後，喝一杯溫暖的茶。）再舉一例：집에 와서 쉬어요.（回到家後休息。）容易錯的地方：돌아오다 的連接形是 돌아와서，不要說 돌아오아서；這一句裡兩個動作的主語要相同。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>일요일</b> 星期日（發音提示：音近「일-요-일」）—— 오늘은 일요일이에요.（今天是星期日。）</li>
+      <li><b>맑다</b> 晴朗、清澈（發音提示：맑아요 音近「말-가-요」）—— 날씨가 맑아요.（天氣晴朗。）</li>
+      <li><b>공원</b> 公園（發音提示：音近「공-원」）—— 공원에 가요.（去公園。）</li>
+      <li><b>나무</b> 樹（發音提示：音近「나-무」）—— 나무가 많아요.（有很多樹。）</li>
+      <li><b>천천히</b> 慢慢地（發音提示：音近「천-천-히」）—— 천천히 걸어요.（慢慢走。）</li>
+      <li><b>바람</b> 風（發音提示：音近「바-람」）—— 바람이 시원해요.（風很涼爽。）</li>
+      <li><b>시원하다</b> 涼爽（發音提示：시원해요 音近「시-원-해-요」）—— 바람이 시원해요.（風很涼爽。）</li>
+      <li><b>따뜻하다</b> 溫暖（發音提示：따뜻한 音近「따-뜨-탄」）—— 따뜻한 차를 마셔요.（喝溫暖的茶。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>每一行讀完先停一下；「천천히」慢慢讀、稍微拉長，聽出慢慢走的感覺；最後一句「따뜻한 차를 마셔요」語氣放輕，句尾自然放下。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">오늘 공원에 가요?（您今天會去公園嗎？試著用韓語回答我吧！）</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 60 課</p></footer>
+</body>
+</html>
