@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 61 課 · 在地鐵站問路｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 61 課 · 2026-12-28</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">在地鐵站問路</p>
+    <h1>오늘은 월요일이에요. 아침이라 사람이 많아요.</h1>
+    <p>在地鐵站問路，學會問市廳站在哪裡、聽懂搭 2 號線就可以、再問要搭幾站。</p>
+    <img class="hero-img" src="../assets/subway-station-directions.jpg" alt="在地鐵站問路場景：女生在明亮的粉彩地鐵站裡禮貌地向站員問路，站員指著旁邊的彩色線路指示牌，月台邊有列車進站，粉彩卡通風格">
+    <div class="korean">
+      <p>오늘은 월요일이에요. 아침이라 사람이 많아요.</p>
+      <p>저는 지하철역에 가요.</p>
+      <p>실례합니다. 시청역은 어디에 있어요?</p>
+      <p>저기 안내판을 보세요. 2호선을 타면 돼요.</p>
+      <p>몇 정거장 가야 해요?</p>
+      <p>세 정거장 가면 돼요. 감사합니다!</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/subway-station-directions.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:22）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/subway-station-directions.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>今天是星期一。因為是早上，人很多。</li>
+      <li>我去地鐵站。</li>
+      <li>不好意思，請問市廳站在哪裡？</li>
+      <li>請看那邊的指示牌。搭 2 號線就可以。</li>
+      <li>要搭幾站？</li>
+      <li>搭三站就可以。謝謝！</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. 場所 + 은/는 어디에 있어요?（……在哪裡？）</h3>
+      <p>是什麼：問某個地方或東西的位置，是問路時最常用的一句。句型結構：場所 + 은/는 + 어디에 있어요?。短文例句：시청역은 어디에 있어요?（市廳站在哪裡？）再舉一例：화장실은 어디에 있어요?（洗手間在哪裡？）容易錯的地方：表示「在哪裡」用 어디에 있어요，不要說 어디에서 있어요；에서 是「在某個地方做事」才用的。</p>
+      <h3>2. 動詞 + (으)면 돼요（只要……就可以）</h3>
+      <p>是什麼：告訴對方「這樣做就可以」，問路、辦事時都很好用。句型結構：動詞詞幹 + (으)면 돼요（有收音加 으면，沒有收音加 면）。短文例句：2호선을 타면 돼요.（搭 2 號線就可以。）再舉一例：여기서 내리면 돼요.（在這裡下車就可以。）容易錯的地方：돼요 的正確寫法是 돼요，不要寫成 되요；타다 是 타면，不是 타으면。</p>
+      <h3>3. 動詞 + 아야/어야 해요（要……／必須……）</h3>
+      <p>是什麼：表示「需要做某件事」，加上幾站、幾點等詞，就可以問「要搭幾站」。句型結構：動詞詞幹 + 아야/어야 해요。短文例句：몇 정거장 가야 해요?（要搭幾站？）再舉一例：지금 가야 해요.（現在要走了。）容易錯的地方：가다 變成 가야 해요，不要說 가아야 해요；句尾的 해요 不要漏掉。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>월요일</b> 星期一（發音提示：音近「월-요-일」）—— 오늘은 월요일이에요.（今天是星期一。）</li>
+      <li><b>지하철역</b> 地鐵站（發音提示：音近「지-하-철-역」）—— 지하철역에 가요.（去地鐵站。）</li>
+      <li><b>실례합니다</b> 不好意思、打擾一下（發音提示：音近「실-례-함-니-다」）—— 問路之前先說 실례합니다，很有禮貌。</li>
+      <li><b>안내판</b> 指示牌、資訊牌（發音提示：音近「안-내-판」）—— 안내판을 보세요.（請看指示牌。）</li>
+      <li><b>호선</b> （地鐵）線（發音提示：2호선 音近「이-호-선」）—— 2호선을 타면 돼요.（搭 2 號線就可以。）</li>
+      <li><b>타다</b> 搭乘（發音提示：音近「타-다」）—— 지하철을 타요.（搭地鐵。）</li>
+      <li><b>정거장</b> 站（數車站時用）（發音提示：音近「정-거-장」）—— 세 정거장 가면 돼요.（搭三站就可以。）</li>
+      <li><b>몇</b> 幾、多少（發音提示：音近「몇」一個音節，短短地讀）—— 몇 정거장 가야 해요?（要搭幾站？）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>每一行讀完先停一下；兩個問句「어디에 있어요?」和「몇 정거장 가야 해요?」句尾輕輕揚起；「시청역」和「세 정거장」讀得清楚一點、稍微重讀，最後一句「감사합니다!」語氣放輕、帶著笑意。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">오늘 지하철을 타요?（您今天搭地鐵嗎？試著用韓語回答我吧！）</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 61 課</p></footer>
+</body>
+</html>
