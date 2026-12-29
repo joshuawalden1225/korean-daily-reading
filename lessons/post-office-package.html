@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 62 課 · 去郵局寄包裹｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 62 課 · 2026-12-29</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">去郵局寄包裹</p>
+    <h1>오늘은 화요일이에요. 저는 우체국에 가요.</h1>
+    <p>去郵局寄包裹，學會說想寄小箱子給朋友、箱子裡有一本書、請寄到釜山、再問多少錢。</p>
+    <img class="hero-img" src="../assets/post-office-package.jpg" alt="去郵局寄包裹場景：女生在明亮的粉彩郵局櫃檯前把小箱子交給工作人員，架子上有包裹和信封，粉彩卡通風格">
+    <div class="korean">
+      <p>오늘은 화요일이에요. 저는 우체국에 가요.</p>
+      <p>친구에게 작은 상자를 보내고 싶어요.</p>
+      <p>상자 안에 책 한 권이 있어요.</p>
+      <p>직원분, 이 상자를 부산으로 보내 주세요.</p>
+      <p>얼마예요? 오천 원이에요.</p>
+      <p>여기 있어요. 감사합니다!</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/post-office-package.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:22）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/post-office-package.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>今天是星期二。我去郵局。</li>
+      <li>我想寄一個小箱子給朋友。</li>
+      <li>箱子裡有一本書。</li>
+      <li>工作人員，請把這個箱子寄到釜山。</li>
+      <li>多少錢？五千韓元。</li>
+      <li>給您。謝謝！</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. 人 + 에게（給某人／對某人）</h3>
+      <p>是什麼：表示動作的對象是某個人，例如「寄給朋友」「打電話給媽媽」。句型結構：人 + 에게 + 動詞。短文例句：친구에게 작은 상자를 보내고 싶어요.（我想寄一個小箱子給朋友。）再舉一例：엄마에게 전화해요.（打電話給媽媽。）容易錯的地方：對象是人的時候用 에게；對象是地方的時候用 에，例如 우체국에 가요，不要說 우체국에게 가요。</p>
+      <h3>2. 動詞 + 고 싶어요（想做……）</h3>
+      <p>是什麼：表示自己想做某件事，是日常會話裡很常用的一句。句型結構：動詞詞幹 + 고 싶어요。短文例句：상자를 보내고 싶어요.（我想寄箱子。）再舉一例：물을 마시고 싶어요.（我想喝水。）容易錯的地方：前面要用動詞，例如 보내고 싶어요；不要把名詞直接放在 고 싶어요 前面，說成 상자고 싶어요。</p>
+      <h3>3. 動詞 + 아/어 주세요（請幫我做……）</h3>
+      <p>是什麼：禮貌地請對方幫忙做一件事，在郵局、商店、餐廳都很常用。句型結構：動詞詞幹 + 아/어 주세요。短文例句：이 상자를 부산으로 보내 주세요.（請把這個箱子寄到釜山。）再舉一例：천천히 말해 주세요.（請慢慢說。）容易錯的地方：보내다 變成 보내 주세요，不要說 보내어 주세요；句尾的 주세요 不要漏掉，不然會變得不夠禮貌。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>화요일</b> 星期二（發音提示：音近「화-요-일」）—— 오늘은 화요일이에요.（今天是星期二。）</li>
+      <li><b>우체국</b> 郵局（發音提示：音近「우-체-국」）—— 우체국에 가요.（去郵局。）</li>
+      <li><b>상자</b> 箱子（發音提示：音近「상-자」）—— 작은 상자를 보내요.（寄一個小箱子。）</li>
+      <li><b>보내다</b> 寄、送（發音提示：音近「보-내-다」）—— 친구에게 보내고 싶어요.（想寄給朋友。）</li>
+      <li><b>안에</b> 裡面（發音提示：音近「안-에」）—— 상자 안에 책이 있어요.（箱子裡有書。）</li>
+      <li><b>권</b> 本（數書時用）（發音提示：音近「권」一個音節）—— 책 한 권이 있어요.（有一本書。）</li>
+      <li><b>직원</b> 工作人員、職員（發音提示：音近「직-원」）—— 직원분, 보내 주세요.（工作人員，請幫我寄。）</li>
+      <li><b>얼마예요?</b> 多少錢？（發音提示：音近「얼-마-예-요」）—— 얼마예요? 오천 원이에요.（多少錢？五千韓元。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>每一行讀完先停一下；「얼마예요?」句尾輕輕揚起；「우체국」和「보내 주세요」讀得清楚一點、稍微重讀，最後一句「감사합니다!」語氣放輕、帶著笑意。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">오늘 우체국에 가요?（您今天去郵局嗎？試著用韓語回答我吧！）</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 62 課</p></footer>
+</body>
+</html>
