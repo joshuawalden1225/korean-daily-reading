@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 63 課 · 在服裝店買圍巾｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 63 課 · 2026-12-30</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">在服裝店買圍巾</p>
+    <h1>오늘은 수요일이에요. 날씨가 추워요.</h1>
+    <p>在服裝店買圍巾，學會說天氣很冷、想買溫暖的圍巾、問紅色圍巾多少錢、試戴後說就要這個。</p>
+    <img class="hero-img" src="../assets/clothing-store-scarf.jpg" alt="在服裝店買圍巾場景：女生在溫馨的粉彩服裝店裡試戴紅色圍巾，店員微笑站在旁邊，架上有彩色圍巾和冬衣，窗外下著雪，粉彩卡通風格">
+    <div class="korean">
+      <p>오늘은 수요일이에요. 날씨가 추워요.</p>
+      <p>저는 옷 가게에 가요.</p>
+      <p>따뜻한 목도리를 사고 싶어요.</p>
+      <p>이 빨간 목도리는 얼마예요?</p>
+      <p>이만 원이에요. 한번 써 보세요.</p>
+      <p>좋아요. 이걸로 주세요. 감사합니다!</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/clothing-store-scarf.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:21）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/clothing-store-scarf.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>今天是星期三。天氣很冷。</li>
+      <li>我去服裝店。</li>
+      <li>我想買一條溫暖的圍巾。</li>
+      <li>這條紅色圍巾多少錢？</li>
+      <li>兩萬韓元。請試戴看看。</li>
+      <li>好，就要這個。謝謝！</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. 形容詞 + 아요／어요（描述狀態）</h3>
+      <p>是什麼：用形容詞描述天氣、東西或感覺，例如「冷」「溫暖」「好」。句型結構：形容詞詞幹 + 아요／어요。短文例句：날씨가 추워요.（天氣很冷。）再舉一例：오늘은 따뜻해요.（今天很溫暖。）容易錯的地方：춥다 變成 추워요，不要說 춥어요；這是 ㅂ 不規則變化，先記住 추워요 這個常用說法就好。</p>
+      <h3>2. 한번 + 動詞 + 아／어 보세요（請試著做看看）</h3>
+      <p>是什麼：禮貌地請對方試一試某件事，在商店試穿、試戴時很常用。句型結構：한번 + 動詞詞幹 + 아／어 보세요。短文例句：한번 써 보세요.（請試戴看看。）再舉一例：한번 입어 보세요.（請試穿看看。）容易錯的地方：圍巾、帽子用 쓰다，衣服用 입다，鞋子用 신다，不要全部都用 입다。</p>
+      <h3>3. 이걸로 주세요（就要這個）</h3>
+      <p>是什麼：選好東西後，告訴店員「就要這個」，買東西時非常實用。句型結構：이걸로 + 주세요。短文例句：이걸로 주세요.（就要這個。）再舉一例：저걸로 주세요.（就要那個。）容易錯的地方：이걸로 是「用這個／選這個」的意思，不要只說 이거 주세요 以外就停住；加上 로，意思才是「就選這個」。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>수요일</b> 星期三（發音提示：音近「수-요-일」）—— 오늘은 수요일이에요.（今天是星期三。）</li>
+      <li><b>날씨</b> 天氣（發音提示：音近「날-씨」）—— 날씨가 추워요.（天氣很冷。）</li>
+      <li><b>춥다</b> 冷（發音提示：音近「춥-다」）—— 오늘은 추워요.（今天很冷。）</li>
+      <li><b>옷 가게</b> 服裝店（發音提示：音近「옷 가-게」）—— 옷 가게에 가요.（去服裝店。）</li>
+      <li><b>따뜻하다</b> 溫暖的（發音提示：音近「따-뜻-하-다」）—— 따뜻한 목도리예요.（是溫暖的圍巾。）</li>
+      <li><b>목도리</b> 圍巾（發音提示：音近「목-도-리」）—— 목도리를 사고 싶어요.（想買圍巾。）</li>
+      <li><b>빨간</b> 紅色的（發音提示：音近「빨-간」）—— 빨간 목도리예요.（是紅色圍巾。）</li>
+      <li><b>이걸로</b> 就這個（發音提示：音近「이-걸-로」）—— 이걸로 주세요.（就要這個。）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>每一行讀完先停一下；「얼마예요?」句尾輕輕揚起；「날씨가 추워요」和「목도리」讀得清楚一點、稍微重讀，最後一句「감사합니다!」語氣放輕、帶著笑意。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">오늘 날씨가 추워요?（今天天氣冷嗎？試著用韓語回答我吧！）</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 63 課</p></footer>
+</body>
+</html>
