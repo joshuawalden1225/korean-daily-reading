@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第 64 課 · 年末給朋友打電話約見面｜每日韓語跟讀</title>
+<link rel="stylesheet" href="../style.css">
+<style>body{margin:0;background:#fff8f0;color:#22223b;font-family:system-ui,-apple-system,"PingFang TC",sans-serif;line-height:1.7}.topbar{max-width:980px;margin:0 auto;padding:18px 20px;display:flex;justify-content:space-between}.topbar a{color:#22223b;text-decoration:none;font-weight:800}main{max-width:980px;margin:0 auto;padding:20px}.lesson{background:#fff;border:2px solid #f1e3d3;border-radius:24px;padding:28px}.lesson img.hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:18px}.korean{font-size:19px;background:#f8fbff;border-left:6px solid #a2d2ff;border-radius:12px;padding:16px 20px}audio{width:100%;margin:16px 0}.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid #22223b;text-decoration:none}.btn.primary{background:#22223b;color:#fff}.question{background:#fff3bf;border-radius:12px;padding:14px;font-weight:700}</style>
+</head>
+<body>
+<header class="topbar"><a href="../index.html">← 回首頁</a><span>第 64 課 · 2026-12-31</span></header>
+<main>
+  <article class="lesson">
+    <p style="color:#6b7280;font-size:14px;">提示：如果頁面變成純文字、沒有圖片和播放按鈕，說明 Safari 閱讀器模式開了，點地址欄的書本圖標退出閱讀器，即可恢復彩色頁面。</p>
+    <p class="lesson-tag">年末給朋友打電話約見面</p>
+    <h1>오늘은 목요일이에요. 올해 마지막 날이에요.</h1>
+    <p>年末給朋友打電話約見面，學會說天氣很冷、想買溫暖的圍巾、問紅色圍巾多少錢、試戴後說就要這個。</p>
+    <img class="hero-img" src="../assets/year-end-phone-call.jpg" alt="年末給朋友打電話約見面場景：女生在溫馨的粉彩服裝店裡試戴紅色圍巾，店員微笑站在旁邊，架上有彩色圍巾和冬衣，窗外下著雪，粉彩卡通風格">
+    <div class="korean">
+      <p>오늘은 목요일이에요. 올해 마지막 날이에요.</p>
+      <p>저녁에 친구에게 전화해요.</p>
+      <p>"오늘 저녁에 시간 있어요?"</p>
+      <p>"네, 있어요. 같이 밥 먹을까요?"</p>
+      <p>"좋아요. 일곱 시에 카페 앞에서 만나요."</p>
+      <p>"알겠어요. 새해 복 많이 받으세요!"</p>
+    </div>
+    <audio id="lesson-audio" controls preload="metadata"><source src="../audio/year-end-phone-call.mp3" type="audio/mpeg"></audio>
+    <p><button class="btn primary" onclick="toggleAudio()">▶ 播放本課朗讀（約 0:22）</button></p>
+    <p id="audio-status">還沒播放，點上面的大按鈕開始。</p>
+    <p class="audio-note">慢速女聲朗讀，先聽一遍，再一句一句跟讀。如果大按鈕點了還是沒聲音，請點<a href="../audio/year-end-phone-call.mp3">直接打開音頻</a>，或點下面的備用朗讀。</p>
+    <script>
+    function toggleAudio(){
+      var a = document.getElementById('lesson-audio');
+      var s = document.getElementById('audio-status');
+      a.onerror = function(){ s.textContent = '音頻加載失敗，請點下面的“直接打開音頻”。'; };
+      a.onended = function(){ s.textContent = '播放完了。'; };
+      if(a.paused){
+        var p = a.play();
+        if(p && p.catch){ p.then(function(){ s.textContent = '正在播放……'; }).catch(function(){ s.textContent = '播放被擋住了，請點下面的“直接打開音頻”。'; }); }
+        else { s.textContent = '正在播放……'; }
+      } else { a.pause(); s.textContent = '已暫停。'; }
+    }
+    </script>
+    <button class="btn ghost" onclick="readKorean()">瀏覽器朗讀（備用）</button>
+    <script>
+    function readKorean(){
+      var lines = Array.from(document.querySelectorAll('.korean p')).map(function(p){return p.textContent});
+      var synth = window.speechSynthesis; synth.cancel();
+      lines.forEach(function(t){var u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.8; synth.speak(u);});
+    }
+    </script>
+    <h2>逐句翻譯</h2>
+    <ul class="trans">
+      <li>今天是星期四。是今年的最後一天。</li>
+      <li>晚上我打電話給朋友。</li>
+      <li>「今天晚上有時間嗎？」</li>
+      <li>「有。一起吃飯好嗎？」</li>
+      <li>「好。七點在咖啡店前面見面吧。」</li>
+      <li>「知道了。新年快樂，祝您福氣滿滿！」</li>
+    </ul>
+    <h2>文法講解</h2>
+    <div class="grammar">
+      <h3>1. 名詞 + 에게 전화해요（打電話給某人）</h3>
+      <p>是什麼：說「打電話給誰」的時候，用 에게 表示對象。句型結構：人 + 에게 + 전화해요。短文例句：친구에게 전화해요.（打電話給朋友。）再舉一例：엄마에게 전화해요.（打電話給媽媽。）容易錯的地方：對象是人的時候用 에게；去某個地方才用 에，例如 카페에 가요（去咖啡店），不要混在一起。</p>
+      <h3>2. 動詞 + 을까요／ㄹ까요？（一起……好嗎？）</h3>
+      <p>是什麼：提議一起做某件事，問對方好不好。句型結構：動詞詞幹 + 을까요／ㄹ까요？短文例句：같이 밥 먹을까요?（一起吃飯好嗎？）再舉一例：같이 커피 마실까요?（一起喝咖啡好嗎？）容易錯的地方：먹다 後面接 먹을까요，不要說 먹까요；問句句尾要輕輕揚起，語氣才像提議。</p>
+      <h3>3. 시간 있어요?（有時間嗎？）</h3>
+      <p>是什麼：約人見面之前，先問對方有沒有時間。句型結構：時間／名詞 + 있어요?（有……嗎？）短文例句：오늘 저녁에 시간 있어요?（今天晚上有時間嗎？）再舉一例：내일 시간 있어요?（明天有時間嗎？）容易錯的地方：回答「有」說 네, 있어요；回答「沒有」說 아니요, 없어요，不要只說 네 就停住。</p>
+    </div>
+    <h2>常用詞彙</h2>
+    <ul class="vocab">
+      <li><b>목요일</b> 星期四（發音提示：音近「목-요-일」）—— 오늘은 목요일이에요.（今天是星期四。）</li>
+      <li><b>올해</b> 今年（發音提示：音近「올-해」）—— 올해 마지막 날이에요.（是今年的最後一天。）</li>
+      <li><b>마지막</b> 最後（發音提示：音近「마-지-막」）—— 마지막 날이에요.（是最後一天。）</li>
+      <li><b>저녁</b> 晚上（發音提示：音近「저-녁」）—— 저녁에 만나요.（晚上見面。）</li>
+      <li><b>친구</b> 朋友（發音提示：音近「친-구」）—— 친구에게 전화해요.（打電話給朋友。）</li>
+      <li><b>시간</b> 時間（發音提示：音近「시-간」）—— 시간 있어요?（有時間嗎？）</li>
+      <li><b>같이</b> 一起（發音提示：音近「가-치」）—— 같이 밥 먹을까요?（一起吃飯好嗎？）</li>
+      <li><b>새해</b> 新年（發音提示：音近「새-해」）—— 새해 복 많이 받으세요!（新年快樂，祝您福氣滿滿！）</li>
+    </ul>
+    <h2>跟讀小提示</h2>
+    <p>每一行讀完先停一下；「시간 있어요?」和「먹을까요?」句尾輕輕揚起；「마지막 날」和「새해 복」讀得清楚一點、稍微重讀，最後一句帶著笑意、慢慢說。</p>
+    <h2>留給你的問題</h2>
+    <p class="question">오늘 저녁에 친구하고 만나요?（今天晚上會和朋友見面嗎？試著用韓語回答我吧！）</p>
+    <p><a class="back" href="../index.html">← 回首頁</a></p>
+  </article>
+</main>
+<footer><p>每日韓語跟讀 · 第 64 課</p></footer>
+</body>
+</html>
